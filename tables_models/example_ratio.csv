@@ -1,0 +1,235 @@
+path,source,rate_per_ms,ln_ratio
+basal,tree,0.02,0.378911
+basal,tree,0.04,0.312224
+basal,tree,0.06,0.256491
+basal,tree,0.08,0.20862
+basal,tree,0.1,0.166298
+basal,tree,0.12,0.128023
+basal,tree,0.14,0.0928212
+basal,tree,0.16,0.060036
+basal,tree,0.18,0.0292071
+basal,tree,0.2,0
+basal,tree,0.22,-0.0278359
+basal,tree,0.24,-0.0544935
+basal,tree,0.26,-0.0801244
+basal,tree,0.28,-0.10485
+basal,tree,0.3,-0.12877
+basal,tree,0.32,-0.151965
+basal,tree,0.34,-0.174505
+basal,tree,0.36,-0.196446
+basal,tree,0.38,-0.21784
+basal,tree,0.4,-0.238729
+basal,tree,0.42,-0.25915
+basal,tree,0.44,-0.279137
+basal,tree,0.46,-0.298717
+basal,tree,0.48,-0.317917
+basal,tree,0.5,-0.33676
+basal,tree,0.52,-0.355266
+basal,tree,0.54,-0.373454
+basal,tree,0.56,-0.391341
+basal,tree,0.58,-0.408943
+basal,tree,0.6,-0.426272
+basal,tree,0.62,-0.443343
+basal,tree,0.64,-0.460167
+basal,tree,0.66,-0.476755
+basal,tree,0.68,-0.493116
+basal,tree,0.7,-0.509261
+basal,tree,0.72,-0.525198
+basal,tree,0.74,-0.540935
+basal,tree,0.76,-0.55648
+basal,tree,0.78,-0.57184
+basal,"one compartment, same onset",0.02,-5.38208e-05
+basal,"one compartment, same onset",0.04,-9.6655e-06
+basal,"one compartment, same onset",0.06,-2.2894e-06
+basal,"one compartment, same onset",0.08,-1.02463e-06
+basal,"one compartment, same onset",0.1,-7.21536e-07
+basal,"one compartment, same onset",0.12,-5.62842e-07
+basal,"one compartment, same onset",0.14,-4.23303e-07
+basal,"one compartment, same onset",0.16,-2.84302e-07
+basal,"one compartment, same onset",0.18,-1.43269e-07
+basal,"one compartment, same onset",0.2,0
+basal,"one compartment, same onset",0.22,1.45377e-07
+basal,"one compartment, same onset",0.24,2.92697e-07
+basal,"one compartment, same onset",0.26,4.41805e-07
+basal,"one compartment, same onset",0.28,5.92556e-07
+basal,"one compartment, same onset",0.3,7.44819e-07
+basal,"one compartment, same onset",0.32,8.98472e-07
+basal,"one compartment, same onset",0.34,1.0534e-06
+basal,"one compartment, same onset",0.36,1.20951e-06
+basal,"one compartment, same onset",0.38,1.36671e-06
+basal,"one compartment, same onset",0.4,1.52489e-06
+basal,"one compartment, same onset",0.42,1.684e-06
+basal,"one compartment, same onset",0.44,1.84394e-06
+basal,"one compartment, same onset",0.46,2.00465e-06
+basal,"one compartment, same onset",0.48,2.16607e-06
+basal,"one compartment, same onset",0.5,2.32814e-06
+basal,"one compartment, same onset",0.52,2.4908e-06
+basal,"one compartment, same onset",0.54,2.65399e-06
+basal,"one compartment, same onset",0.56,2.81767e-06
+basal,"one compartment, same onset",0.58,2.98179e-06
+basal,"one compartment, same onset",0.6,3.14632e-06
+basal,"one compartment, same onset",0.62,3.3112e-06
+basal,"one compartment, same onset",0.64,3.4764e-06
+basal,"one compartment, same onset",0.66,3.64189e-06
+basal,"one compartment, same onset",0.68,3.80763e-06
+basal,"one compartment, same onset",0.7,3.97359e-06
+basal,"one compartment, same onset",0.72,4.13974e-06
+basal,"one compartment, same onset",0.74,4.30606e-06
+basal,"one compartment, same onset",0.76,4.47251e-06
+basal,"one compartment, same onset",0.78,4.63907e-06
+basal,"one compartment, 2 ms later",0.02,0.359059
+basal,"one compartment, 2 ms later",0.04,0.319805
+basal,"one compartment, 2 ms later",0.06,0.279962
+basal,"one compartment, 2 ms later",0.08,0.239993
+basal,"one compartment, 2 ms later",0.1,0.199998
+basal,"one compartment, 2 ms later",0.12,0.159999
+basal,"one compartment, 2 ms later",0.14,0.12
+basal,"one compartment, 2 ms later",0.16,0.0799997
+basal,"one compartment, 2 ms later",0.18,0.0399999
+basal,"one compartment, 2 ms later",0.2,0
+basal,"one compartment, 2 ms later",0.22,-0.0399999
+basal,"one compartment, 2 ms later",0.24,-0.0799997
+basal,"one compartment, 2 ms later",0.26,-0.12
+basal,"one compartment, 2 ms later",0.28,-0.159999
+basal,"one compartment, 2 ms later",0.3,-0.199999
+basal,"one compartment, 2 ms later",0.32,-0.239999
+basal,"one compartment, 2 ms later",0.34,-0.279999
+basal,"one compartment, 2 ms later",0.36,-0.319999
+basal,"one compartment, 2 ms later",0.38,-0.359999
+basal,"one compartment, 2 ms later",0.4,-0.399998
+basal,"one compartment, 2 ms later",0.42,-0.439998
+basal,"one compartment, 2 ms later",0.44,-0.479998
+basal,"one compartment, 2 ms later",0.46,-0.519998
+basal,"one compartment, 2 ms later",0.48,-0.559998
+basal,"one compartment, 2 ms later",0.5,-0.599998
+basal,"one compartment, 2 ms later",0.52,-0.639998
+basal,"one compartment, 2 ms later",0.54,-0.679997
+basal,"one compartment, 2 ms later",0.56,-0.719997
+basal,"one compartment, 2 ms later",0.58,-0.759997
+basal,"one compartment, 2 ms later",0.6,-0.799997
+basal,"one compartment, 2 ms later",0.62,-0.839997
+basal,"one compartment, 2 ms later",0.64,-0.879997
+basal,"one compartment, 2 ms later",0.66,-0.919996
+basal,"one compartment, 2 ms later",0.68,-0.959996
+basal,"one compartment, 2 ms later",0.7,-0.999996
+basal,"one compartment, 2 ms later",0.72,-1.04
+basal,"one compartment, 2 ms later",0.74,-1.08
+basal,"one compartment, 2 ms later",0.76,-1.12
+basal,"one compartment, 2 ms later",0.78,-1.16
+apical,tree,0.02,0.922855
+apical,tree,0.04,0.786791
+apical,tree,0.06,0.662335
+apical,tree,0.08,0.548334
+apical,tree,0.1,0.442866
+apical,tree,0.12,0.34434
+apical,tree,0.14,0.251574
+apical,tree,0.16,0.163687
+apical,tree,0.18,0.0800044
+apical,tree,0.2,0
+apical,tree,0.22,-0.0767505
+apical,tree,0.24,-0.150594
+apical,tree,0.26,-0.221819
+apical,tree,0.28,-0.29067
+apical,tree,0.3,-0.357354
+apical,tree,0.32,-0.422051
+apical,tree,0.34,-0.484917
+apical,tree,0.36,-0.546087
+apical,tree,0.38,-0.605684
+apical,tree,0.4,-0.663814
+apical,tree,0.42,-0.720572
+apical,tree,0.44,-0.776045
+apical,tree,0.46,-0.830309
+apical,tree,0.48,-0.883434
+apical,tree,0.5,-0.935484
+apical,tree,0.52,-0.986517
+apical,tree,0.54,-1.03659
+apical,tree,0.56,-1.08574
+apical,tree,0.58,-1.13402
+apical,tree,0.6,-1.18147
+apical,tree,0.62,-1.22813
+apical,tree,0.64,-1.27404
+apical,tree,0.66,-1.31922
+apical,tree,0.68,-1.3637
+apical,tree,0.7,-1.40752
+apical,tree,0.72,-1.45071
+apical,tree,0.74,-1.49327
+apical,tree,0.76,-1.53525
+apical,tree,0.78,-1.57666
+apical,"one compartment, same onset",0.02,-5.83138e-05
+apical,"one compartment, same onset",0.04,-1.04415e-05
+apical,"one compartment, same onset",0.06,-2.44862e-06
+apical,"one compartment, same onset",0.08,-1.08195e-06
+apical,"one compartment, same onset",0.1,-7.58001e-07
+apical,"one compartment, same onset",0.12,-5.90667e-07
+apical,"one compartment, same onset",0.14,-4.44166e-07
+apical,"one compartment, same onset",0.16,-2.98318e-07
+apical,"one compartment, same onset",0.18,-1.50336e-07
+apical,"one compartment, same onset",0.2,0
+apical,"one compartment, same onset",0.22,1.52554e-07
+apical,"one compartment, same onset",0.24,3.07152e-07
+apical,"one compartment, same onset",0.26,4.63628e-07
+apical,"one compartment, same onset",0.28,6.21828e-07
+apical,"one compartment, same onset",0.3,7.81613e-07
+apical,"one compartment, same onset",0.32,9.42855e-07
+apical,"one compartment, same onset",0.34,1.10544e-06
+apical,"one compartment, same onset",0.36,1.26925e-06
+apical,"one compartment, same onset",0.38,1.4342e-06
+apical,"one compartment, same onset",0.4,1.60019e-06
+apical,"one compartment, same onset",0.42,1.76714e-06
+apical,"one compartment, same onset",0.44,1.93497e-06
+apical,"one compartment, same onset",0.46,2.1036e-06
+apical,"one compartment, same onset",0.48,2.27296e-06
+apical,"one compartment, same onset",0.5,2.44301e-06
+apical,"one compartment, same onset",0.52,2.61367e-06
+apical,"one compartment, same onset",0.54,2.78488e-06
+apical,"one compartment, same onset",0.56,2.95661e-06
+apical,"one compartment, same onset",0.58,3.1288e-06
+apical,"one compartment, same onset",0.6,3.30141e-06
+apical,"one compartment, same onset",0.62,3.47439e-06
+apical,"one compartment, same onset",0.64,3.6477e-06
+apical,"one compartment, same onset",0.66,3.82131e-06
+apical,"one compartment, same onset",0.68,3.99518e-06
+apical,"one compartment, same onset",0.7,4.16928e-06
+apical,"one compartment, same onset",0.72,4.34358e-06
+apical,"one compartment, same onset",0.74,4.51805e-06
+apical,"one compartment, same onset",0.76,4.69266e-06
+apical,"one compartment, same onset",0.78,4.86738e-06
+apical,"one compartment, 2 ms later",0.02,0.359049
+apical,"one compartment, 2 ms later",0.04,0.319803
+apical,"one compartment, 2 ms later",0.06,0.279962
+apical,"one compartment, 2 ms later",0.08,0.239992
+apical,"one compartment, 2 ms later",0.1,0.199998
+apical,"one compartment, 2 ms later",0.12,0.159999
+apical,"one compartment, 2 ms later",0.14,0.12
+apical,"one compartment, 2 ms later",0.16,0.0799997
+apical,"one compartment, 2 ms later",0.18,0.0399998
+apical,"one compartment, 2 ms later",0.2,0
+apical,"one compartment, 2 ms later",0.22,-0.0399998
+apical,"one compartment, 2 ms later",0.24,-0.0799997
+apical,"one compartment, 2 ms later",0.26,-0.12
+apical,"one compartment, 2 ms later",0.28,-0.159999
+apical,"one compartment, 2 ms later",0.3,-0.199999
+apical,"one compartment, 2 ms later",0.32,-0.239999
+apical,"one compartment, 2 ms later",0.34,-0.279999
+apical,"one compartment, 2 ms later",0.36,-0.319999
+apical,"one compartment, 2 ms later",0.38,-0.359999
+apical,"one compartment, 2 ms later",0.4,-0.399998
+apical,"one compartment, 2 ms later",0.42,-0.439998
+apical,"one compartment, 2 ms later",0.44,-0.479998
+apical,"one compartment, 2 ms later",0.46,-0.519998
+apical,"one compartment, 2 ms later",0.48,-0.559998
+apical,"one compartment, 2 ms later",0.5,-0.599998
+apical,"one compartment, 2 ms later",0.52,-0.639997
+apical,"one compartment, 2 ms later",0.54,-0.679997
+apical,"one compartment, 2 ms later",0.56,-0.719997
+apical,"one compartment, 2 ms later",0.58,-0.759997
+apical,"one compartment, 2 ms later",0.6,-0.799997
+apical,"one compartment, 2 ms later",0.62,-0.839997
+apical,"one compartment, 2 ms later",0.64,-0.879996
+apical,"one compartment, 2 ms later",0.66,-0.919996
+apical,"one compartment, 2 ms later",0.68,-0.959996
+apical,"one compartment, 2 ms later",0.7,-0.999996
+apical,"one compartment, 2 ms later",0.72,-1.04
+apical,"one compartment, 2 ms later",0.74,-1.08
+apical,"one compartment, 2 ms later",0.76,-1.12
+apical,"one compartment, 2 ms later",0.78,-1.16

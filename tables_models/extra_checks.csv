@@ -1,0 +1,59 @@
+comparison,rates,setting,cases,usable_pct,above_recorded_limit_pct,above_mixture_limit_pct
+"one site, active neuron","0.06, 0.20, 0.34","-70 mV, equal strength",18540,100,4.5901,0
+"one site, active neuron","0.06, 0.20, 0.34","-70 mV, distal four times weaker",18540,100,4.1316,0
+"one site, active neuron","0.06, 0.20, 0.34","-70 mV, distal four times stronger",18540,100,5.0647,0
+"one site, active neuron","0.20, 0.40, 0.60","-70 mV, equal strength",18540,100,4.3096,0
+"one site, active neuron","0.20, 0.40, 0.60","-70 mV, distal four times weaker",18540,100,4.2718,0
+"one site, active neuron","0.20, 0.40, 0.60","-70 mV, distal four times stronger",18540,100,4.0723,0
+"one site, active neuron","0.06, 0.20, 0.34","-80 mV, equal strength",18540,100,4.6117,0
+"one site, active neuron","0.06, 0.20, 0.34","-80 mV, distal four times weaker",18540,100,4.11,0
+"one site, active neuron","0.06, 0.20, 0.34","-80 mV, distal four times stronger",18540,100,5.1888,0
+"one site, active neuron","0.20, 0.40, 0.60","-80 mV, equal strength",18540,100,4.315,0
+"one site, active neuron","0.20, 0.40, 0.60","-80 mV, distal four times weaker",18540,100,4.2665,0
+"one site, active neuron","0.20, 0.40, 0.60","-80 mV, distal four times stronger",18540,100,4.0885,0
+"one site, active neuron","0.06, 0.20, 0.34","-60 mV, equal strength",18540,100,4.6063,0
+"one site, active neuron","0.06, 0.20, 0.34","-60 mV, distal four times weaker",18540,100,4.1262,0
+"one site, active neuron","0.06, 0.20, 0.34","-60 mV, distal four times stronger",18540,100,5.1133,0
+"one site, active neuron","0.20, 0.40, 0.60","-60 mV, equal strength",18540,100,4.315,0
+"one site, active neuron","0.20, 0.40, 0.60","-60 mV, distal four times weaker",18540,100,4.2718,0
+"one site, active neuron","0.20, 0.40, 0.60","-60 mV, distal four times stronger",18540,100,4.0831,0
+basal > 160 um,"0.06, 0.20, 0.34","proximal x1, distal x1",908,100,48.458,8.1498
+apical 200-400 um,"0.06, 0.20, 0.34","proximal x1, distal x1",1604,100,85.1,39.464
+apical > 400 um,"0.06, 0.20, 0.34","proximal x1, distal x1",1640,100,98.11,87.378
+same distance,"0.06, 0.20, 0.34","first x1, second x1",4540,100,0.13216,0.022026
+basal > 160 um,"0.06, 0.20, 0.34","proximal x1, distal x0.1",908,100,15.419,1.8722
+apical 200-400 um,"0.06, 0.20, 0.34","proximal x1, distal x0.1",1604,100,68.579,27.307
+apical > 400 um,"0.06, 0.20, 0.34","proximal x1, distal x0.1",1640,100,96.707,81.341
+same distance,"0.06, 0.20, 0.34","first x1, second x0.1",4540,100,0.066079,0
+basal > 160 um,"0.06, 0.20, 0.34","proximal x1, distal x4",908,100,87.996,44.604
+apical 200-400 um,"0.06, 0.20, 0.34","proximal x1, distal x4",1604,100,96.883,70.511
+apical > 400 um,"0.06, 0.20, 0.34","proximal x1, distal x4",1640,100,99.268,95.549
+same distance,"0.06, 0.20, 0.34","first x1, second x4",4540,100,2.6432,0.066079
+basal > 160 um,"0.06, 0.20, 0.34","proximal x0.1, distal x1",908,100,51.542,9.9119
+apical 200-400 um,"0.06, 0.20, 0.34","proximal x0.1, distal x1",1604,100,87.656,42.706
+apical > 400 um,"0.06, 0.20, 0.34","proximal x0.1, distal x1",1640,100,98.293,89.024
+same distance,"0.06, 0.20, 0.34","first x0.1, second x1",4540,100,0.52863,0.022026
+basal > 160 um,"0.06, 0.20, 0.34","proximal x4, distal x1",908,100,28.084,3.304
+apical 200-400 um,"0.06, 0.20, 0.34","proximal x4, distal x1",1604,100,71.571,26.122
+apical > 400 um,"0.06, 0.20, 0.34","proximal x4, distal x1",1640,100,96.89,82.012
+same distance,"0.06, 0.20, 0.34","first x4, second x1",4540,100,0.022026,0
+basal > 160 um,"0.20, 0.40, 0.60","proximal x1, distal x1",908,100,84.581,12.555
+apical 200-400 um,"0.20, 0.40, 0.60","proximal x1, distal x1",1604,100,98.566,61.534
+apical > 400 um,"0.20, 0.40, 0.60","proximal x1, distal x1",1640,100,100,98.537
+same distance,"0.20, 0.40, 0.60","first x1, second x1",4540,100,0.4185,0.022026
+basal > 160 um,"0.20, 0.40, 0.60","proximal x1, distal x0.1",908,100,71.035,7.5991
+apical 200-400 um,"0.20, 0.40, 0.60","proximal x1, distal x0.1",1604,100,96.696,56.733
+apical > 400 um,"0.20, 0.40, 0.60","proximal x1, distal x0.1",1640,100,100,98.11
+same distance,"0.20, 0.40, 0.60","first x1, second x0.1",4540,100,0.26432,0.022026
+basal > 160 um,"0.20, 0.40, 0.60","proximal x1, distal x4",908,100,97.797,34.251
+apical 200-400 um,"0.20, 0.40, 0.60","proximal x1, distal x4",1604,100,99.751,74.002
+apical > 400 um,"0.20, 0.40, 0.60","proximal x1, distal x4",1640,100,100,98.902
+same distance,"0.20, 0.40, 0.60","first x1, second x4",4540,100,1.5419,0.022026
+basal > 160 um,"0.20, 0.40, 0.60","proximal x0.1, distal x1",908,100,85.793,14.097
+apical 200-400 um,"0.20, 0.40, 0.60","proximal x0.1, distal x1",1604,100,99.002,64.027
+apical > 400 um,"0.20, 0.40, 0.60","proximal x0.1, distal x1",1640,100,100,98.598
+same distance,"0.20, 0.40, 0.60","first x0.1, second x1",4540,100,0.63877,0.022026
+basal > 160 um,"0.20, 0.40, 0.60","proximal x4, distal x1",908,100,75.33,6.9383
+apical 200-400 um,"0.20, 0.40, 0.60","proximal x4, distal x1",1604,100,96.509,51.995
+apical > 400 um,"0.20, 0.40, 0.60","proximal x4, distal x1",1640,100,99.939,97.927
+same distance,"0.20, 0.40, 0.60","first x4, second x1",4540,100,0.11013,0

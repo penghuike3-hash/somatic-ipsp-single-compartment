@@ -1,0 +1,33 @@
+response,assumed_driving_force_mV,usable,median_R_low,excluded_R1_01,excluded_R1_02,excluded_R1
+basal input,2.5,206,1.026,186,147,
+apical input,2.5,205,1.0827,204,201,
+basal input,3.5,206,1.0265,187,149,
+apical input,3.5,205,1.0832,204,201,
+basal input,4,206,1.0266,187,150,
+apical input,4,205,1.0834,204,201,
+basal input,5,206,1.0268,187,151,
+apical input,5,205,1.0838,204,201,
+basal input,6,206,1.0269,187,151,
+apical input,6,205,1.0842,204,201,
+basal input,7.5,206,1.027,187,151,
+apical input,7.5,205,1.0844,204,201,
+basal input,10,206,1.0271,187,152,
+apical input,10,205,1.0845,204,201,
+basal input,15,206,1.0272,187,152,
+apical input,15,205,1.0846,204,201,
+"single compartment at the limit, delay 0 ms",2.5,206,1,0,0,0
+"single compartment at the limit, delay 0 ms",3.5,206,1,0,0,0
+"single compartment at the limit, delay 0 ms",4,206,1,0,0,0
+"single compartment at the limit, delay 0 ms",5,206,1,0,0,0
+"single compartment at the limit, delay 0 ms",6,206,1,0,0,0
+"single compartment at the limit, delay 0 ms",7.5,206,1,0,0,0
+"single compartment at the limit, delay 0 ms",10,206,1,0,0,45
+"single compartment at the limit, delay 0 ms",15,206,1,0,0,97
+"single compartment at the limit, delay 4 ms",2.5,206,1,0,0,0
+"single compartment at the limit, delay 4 ms",3.5,206,1,0,0,0
+"single compartment at the limit, delay 4 ms",4,206,1,0,0,0
+"single compartment at the limit, delay 4 ms",5,206,1,0,0,0
+"single compartment at the limit, delay 4 ms",6,206,1,0,0,0
+"single compartment at the limit, delay 4 ms",7.5,206,1,0,0,0
+"single compartment at the limit, delay 4 ms",10,206,1,0,0,42
+"single compartment at the limit, delay 4 ms",15,206,1,0,0,94

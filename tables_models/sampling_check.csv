@@ -1,0 +1,19 @@
+quantity,value
+"max of 2 (p1 + p2) / L_s(f, 90), must stay below s + 2, s = 0.06",0.6189
+"max of 2 (p1 + p2) / L_s(f, 90), must stay below s + 2, s = 0.1",0.7389
+"max of 2 (p1 + p2) / L_s(f, 90), must stay below s + 2, s = 0.2",1.063
+"max of 2 (p1 + p2) / L_s(f, 90), must stay below s + 2, s = 0.3",1.326
+"max of 2 (p1 + p2) / L_s(f, 90), must stay below s + 2, s = 0.34",1.423
+"max of 2 (p1 + p2) / L_s(f, 90), must stay below s + 2, s = 0.4",1.563
+"max of 2 (p1 + p2) / L_s(f, 90), must stay below s + 2, s = 0.5",1.786
+"max of 2 (p1 + p2) / L_s(f, 90), must stay below s + 2, s = 0.6",2.003
+"smallest peak, mV",0.04633
+"largest peak, mV",3.601
+slow: largest error of the contrast,9.105e-07
+slow: largest error / allowance,0.0008452
+slow: smallest allowance,0.0001374
+slow: largest allowance,0.2236
+fast: largest error of the contrast,2.03e-06
+fast: largest error / allowance,0.002024
+fast: smallest allowance,0.0001917
+fast: largest allowance,0.2649

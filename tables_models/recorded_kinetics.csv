@@ -1,0 +1,29 @@
+path,source,allowed_R,cases,excluded_pct,median_cell_pct
+basal,tree,1,18540,73.981,74.444
+basal,tree,1.005,18540,69.644,69.444
+basal,tree,1.01,18540,65.545,61.667
+basal,tree,1.015,18540,61.483,58.889
+basal,tree,1.02,18540,57.389,55.556
+basal,tree,1.03,18540,48.042,46.667
+basal,tree,1.05,18540,30.291,26.667
+basal,one compartment,1,18540,43.333,43.333
+basal,one compartment,1.005,18540,37.26,37.778
+basal,one compartment,1.01,18540,31.899,32.222
+basal,one compartment,1.015,18540,26.953,26.667
+basal,one compartment,1.02,18540,21.079,21.111
+basal,one compartment,1.03,18540,13.754,13.333
+basal,one compartment,1.05,18540,3.3333,3.3333
+apical,tree,1,18450,95.48,98.889
+apical,tree,1.005,18450,94.287,98.889
+apical,tree,1.01,18450,92.9,98.889
+apical,tree,1.015,18450,91.463,97.778
+apical,tree,1.02,18450,89.653,96.667
+apical,tree,1.03,18450,85.339,92.222
+apical,tree,1.05,18450,74.623,82.222
+apical,one compartment,1,18450,43.333,43.333
+apical,one compartment,1.005,18450,37.599,37.778
+apical,one compartment,1.01,18450,32.141,32.222
+apical,one compartment,1.015,18450,27.664,27.778
+apical,one compartment,1.02,18450,21.247,21.111
+apical,one compartment,1.03,18450,14.255,14.444
+apical,one compartment,1.05,18450,3.3333,3.3333

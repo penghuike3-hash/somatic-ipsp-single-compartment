@@ -1,0 +1,3 @@
+path,cells,reproduced_within_0p1pct,reproduced_within_1pct,reproduced_within_2pct,median_R_low,median_R_low_synchronous,median_R_exact_1pct,q25,q75,median_ratio_log
+basal,206,0,206,206,1.0268,1.0369,1.0375,1.0294,1.049,1.0118
+apical,205,6,178,179,1.0838,1.0945,1.0954,1.0746,1.1169,1.0045

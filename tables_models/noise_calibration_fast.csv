@@ -1,0 +1,7 @@
+noise,critical,cell,peaks,distal_delay_ms,pairs,needed,nominal_pct,calibrated_pct,calibrated_upper97_5_pct
+resampled,2.44957,515524026,basal peaks,4,800,2.44957,8.71277,4.35486,4.58144
+resampled,2.44957,490916882,4 x basal peaks,4,64,2.41579,8.60291,3.5614,3.76775
+resampled,2.44957,314642645,basal peaks,4,800,2.31427,8.77075,3.61328,3.82102
+gaussian,2.45051,314642645,basal peaks,4,800,2.45051,8.87756,4.08936,4.30942
+gaussian,2.45051,589760138,4 x basal peaks,4,64,2.4382,8.49609,3.94592,4.16236
+gaussian,2.45051,477135941,basal peaks,4,800,2.41741,9.03015,3.76892,3.98079

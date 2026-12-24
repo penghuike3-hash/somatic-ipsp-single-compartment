@@ -1,0 +1,801 @@
+path,pairs,split,rule,selected,compartment_pct,tree_pct
+basal,50,0,chosen triple,"(0.4, 0.5)",10.228,34.154
+basal,50,0,manuscript triple,"(0.2, 0.7)",10.241,22.682
+basal,50,0,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",10.228,34.154
+basal,50,0,rise 20-80 %,rise 20-80 %,11.81,28.158
+basal,50,0,rise 10-90 %,rise 10-90 %,10.423,19.72
+apical,50,0,chosen triple,"(0.4, 0.5)",8.5526,35.322
+apical,50,0,manuscript triple,"(0.2, 0.7)",6.5724,14.467
+apical,50,0,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",8.5526,35.322
+apical,50,0,rise 20-80 %,rise 20-80 %,4.3487,2.6447
+apical,50,0,rise 10-90 %,rise 10-90 %,3.9079,2.6184
+basal,50,1,chosen triple,"(0.5, 0.7)",7.1989,29.812
+basal,50,1,manuscript triple,"(0.2, 0.7)",8.0966,20.898
+basal,50,1,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.125,29.727
+basal,50,1,rise 20-80 %,rise 20-80 %,6.7045,11.381
+basal,50,1,rise 10-90 %,rise 10-90 %,6.1136,9.0795
+apical,50,1,chosen triple,"(0.4, 0.5)",7.8727,33.01
+apical,50,1,manuscript triple,"(0.2, 0.7)",7.3968,15.694
+apical,50,1,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.8727,33.01
+apical,50,1,rise 20-80 %,rise 20-80 %,6.4278,3.5034
+apical,50,1,rise 10-90 %,rise 10-90 %,6.9495,3.9507
+basal,50,2,chosen triple,"(0.4, 0.5)",7.2304,30.386
+basal,50,2,manuscript triple,"(0.2, 0.7)",1.6605,7.1078
+basal,50,2,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.2304,30.386
+basal,50,2,rise 20-80 %,rise 20-80 %,2.5184,3.3333
+basal,50,2,rise 10-90 %,rise 10-90 %,2.6042,3.8297
+apical,50,2,chosen triple,"(0.4, 0.5)",2.8342,31.838
+apical,50,2,manuscript triple,"(0.2, 0.7)",2.104,7.3391
+apical,50,2,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.8342,31.838
+apical,50,2,rise 20-80 %,rise 20-80 %,4.6535,3.453
+apical,50,2,rise 10-90 %,rise 10-90 %,4.7215,3.1312
+basal,50,3,chosen triple,"(0.5, 0.5)",5.6187,27.588
+basal,50,3,manuscript triple,"(0.2, 0.7)",10.751,20.997
+basal,50,3,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",5.2778,25.429
+basal,50,3,rise 20-80 %,rise 20-80 %,14.931,32.614
+basal,50,3,rise 10-90 %,rise 10-90 %,15.751,29.097
+apical,50,3,chosen triple,"(0.4, 0.5)",7.4107,32.838
+apical,50,3,manuscript triple,"(0.2, 0.7)",8.8329,19.349
+apical,50,3,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.4107,32.838
+apical,50,3,rise 20-80 %,rise 20-80 %,6.0906,4.8151
+apical,50,3,rise 10-90 %,rise 10-90 %,5.6314,4.5344
+basal,50,4,chosen triple,"(0.4, 0.5)",6.9974,28.247
+basal,50,4,manuscript triple,"(0.2, 0.7)",4.491,12.558
+basal,50,4,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",6.9974,28.247
+basal,50,4,rise 20-80 %,rise 20-80 %,3.7758,5
+basal,50,4,rise 10-90 %,rise 10-90 %,3.982,5.5155
+apical,50,4,chosen triple,"(0.4, 0.5)",4.7786,30.267
+apical,50,4,manuscript triple,"(0.2, 0.7)",4.0495,10.534
+apical,50,4,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",4.7786,30.267
+apical,50,4,rise 20-80 %,rise 20-80 %,4.0299,2.5326
+apical,50,4,rise 10-90 %,rise 10-90 %,3.8086,2.4544
+basal,50,5,chosen triple,"(0.5, 0.5)",0.94952,15.763
+basal,50,5,manuscript triple,"(0.2, 0.7)",1.1118,4.0865
+basal,50,5,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0.4988,13.696
+basal,50,5,rise 20-80 %,rise 20-80 %,2.1154,2.3798
+basal,50,5,rise 10-90 %,rise 10-90 %,2.1094,2.6382
+apical,50,5,chosen triple,"(0.4, 0.5)",2.2027,29.424
+apical,50,5,manuscript triple,"(0.2, 0.7)",3.6893,10.285
+apical,50,5,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.2027,29.424
+apical,50,5,rise 20-80 %,rise 20-80 %,3.9381,1.5655
+apical,50,5,rise 10-90 %,rise 10-90 %,3.9927,1.6869
+basal,50,6,chosen triple,"(0.4, 0.5)",1.3679,25.254
+basal,50,6,manuscript triple,"(0.2, 0.7)",2.8361,10.943
+basal,50,6,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",1.3679,25.254
+basal,50,6,rise 20-80 %,rise 20-80 %,3.1073,4.5637
+basal,50,6,rise 10-90 %,rise 10-90 %,3.7146,6.2028
+apical,50,6,chosen triple,"(0.4, 0.5)",2.0165,30.318
+apical,50,6,manuscript triple,"(0.2, 0.7)",3.7205,10.495
+apical,50,6,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.0165,30.318
+apical,50,6,rise 20-80 %,rise 20-80 %,6.1439,4.2983
+apical,50,6,rise 10-90 %,rise 10-90 %,6.0436,3.9917
+basal,50,7,chosen triple,"(0.4, 0.5)",14.068,37.011
+basal,50,7,manuscript triple,"(0.2, 0.7)",16.268,28.084
+basal,50,7,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",14.068,37.011
+basal,50,7,rise 20-80 %,rise 20-80 %,11.309,25.985
+basal,50,7,rise 10-90 %,rise 10-90 %,9.9587,18.945
+apical,50,7,chosen triple,"(0.4, 0.5)",8.7146,32.612
+apical,50,7,manuscript triple,"(0.2, 0.7)",6.533,15.295
+apical,50,7,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",8.7146,32.612
+apical,50,7,rise 20-80 %,rise 20-80 %,6.0377,4.145
+apical,50,7,rise 10-90 %,rise 10-90 %,5.7783,4.1509
+basal,50,8,chosen triple,"(0.4, 0.5)",19.004,38.948
+basal,50,8,manuscript triple,"(0.2, 0.7)",19.827,30.724
+basal,50,8,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",19.004,38.948
+basal,50,8,rise 20-80 %,rise 20-80 %,24.35,42.506
+basal,50,8,rise 10-90 %,rise 10-90 %,21.262,35.804
+apical,50,8,chosen triple,"(0.4, 0.5)",9.7834,33.441
+apical,50,8,manuscript triple,"(0.2, 0.7)",7.1473,16.318
+apical,50,8,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",9.7834,33.441
+apical,50,8,rise 20-80 %,rise 20-80 %,4.7215,3.5334
+apical,50,8,rise 10-90 %,rise 10-90 %,4.505,3.2797
+basal,50,9,chosen triple,"(0.5, 0.5)",9.9421,37.488
+basal,50,9,manuscript triple,"(0.2, 0.7)",6.4873,14.34
+basal,50,9,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.8472,34.763
+basal,50,9,rise 20-80 %,rise 20-80 %,7.5926,11.314
+basal,50,9,rise 10-90 %,rise 10-90 %,6.4931,8.3854
+apical,50,9,chosen triple,"(0.5, 0.5)",8.4201,31.777
+apical,50,9,manuscript triple,"(0.2, 0.7)",7.5231,17.633
+apical,50,9,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.7199,33.634
+apical,50,9,rise 20-80 %,rise 20-80 %,4.103,2.1991
+apical,50,9,rise 10-90 %,rise 10-90 %,4.0104,2.0949
+basal,50,10,chosen triple,"(0.5, 0.7)",0.95874,20.303
+basal,50,10,manuscript triple,"(0.2, 0.7)",1.4988,7.6942
+basal,50,10,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0.78883,19.466
+basal,50,10,rise 20-80 %,rise 20-80 %,2.6456,4.4357
+basal,50,10,rise 10-90 %,rise 10-90 %,3.0886,5.4612
+apical,50,10,chosen triple,"(0.4, 0.5)",2.5182,30.182
+apical,50,10,manuscript triple,"(0.2, 0.7)",2.1784,7.3422
+apical,50,10,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.5182,30.182
+apical,50,10,rise 20-80 %,rise 20-80 %,4.375,3.2342
+apical,50,10,rise 10-90 %,rise 10-90 %,4.4903,3.034
+basal,50,11,chosen triple,"(0.4, 0.5)",9.9524,37.708
+basal,50,11,manuscript triple,"(0.2, 0.7)",9.244,27.47
+basal,50,11,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",9.9524,37.708
+basal,50,11,rise 20-80 %,rise 20-80 %,6.3393,12.548
+basal,50,11,rise 10-90 %,rise 10-90 %,5.8452,9.8274
+apical,50,11,chosen triple,"(0.4, 0.5)",7.8125,35.793
+apical,50,11,manuscript triple,"(0.2, 0.7)",7.5962,17.422
+apical,50,11,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.8125,35.793
+apical,50,11,rise 20-80 %,rise 20-80 %,5.5108,3.6178
+apical,50,11,rise 10-90 %,rise 10-90 %,6.1659,3.8101
+basal,50,12,chosen triple,"(0.5, 0.5)",3.7273,25.903
+basal,50,12,manuscript triple,"(0.2, 0.7)",1.5909,6.6705
+basal,50,12,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.3977,22.909
+basal,50,12,rise 20-80 %,rise 20-80 %,3.1705,4.4375
+basal,50,12,rise 10-90 %,rise 10-90 %,3.2898,4.6591
+apical,50,12,chosen triple,"(0.5, 0.5)",3.4773,30.778
+apical,50,12,manuscript triple,"(0.2, 0.7)",3.642,10.335
+apical,50,12,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3,30.182
+apical,50,12,rise 20-80 %,rise 20-80 %,4.5795,3
+apical,50,12,rise 10-90 %,rise 10-90 %,4.6875,3.0284
+basal,50,13,chosen triple,"(0.4, 0.5)",1.4233,22.345
+basal,50,13,manuscript triple,"(0.2, 0.7)",1.3861,6.1757
+basal,50,13,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",1.4233,22.345
+basal,50,13,rise 20-80 %,rise 20-80 %,1.4233,1.8998
+basal,50,13,rise 10-90 %,rise 10-90 %,1.4666,2.2587
+apical,50,13,chosen triple,"(0.4, 0.5)",2.9562,29.719
+apical,50,13,manuscript triple,"(0.2, 0.7)",3.2812,9.3063
+apical,50,13,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.9562,29.719
+apical,50,13,rise 20-80 %,rise 20-80 %,4.425,3.0437
+apical,50,13,rise 10-90 %,rise 10-90 %,4.7,3.1187
+basal,50,14,chosen triple,"(0.5, 0.5)",2.7852,23.483
+basal,50,14,manuscript triple,"(0.2, 0.7)",0.86165,4.1444
+basal,50,14,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",1.9357,21.796
+basal,50,14,rise 20-80 %,rise 20-80 %,1.7779,2.1784
+basal,50,14,rise 10-90 %,rise 10-90 %,1.7112,2.2209
+apical,50,14,chosen triple,"(0.5, 0.7)",3.7439,33.507
+apical,50,14,manuscript triple,"(0.2, 0.7)",3.6893,10.291
+apical,50,14,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.2949,32.245
+apical,50,14,rise 20-80 %,rise 20-80 %,3.75,2.0934
+apical,50,14,rise 10-90 %,rise 10-90 %,3.665,1.9903
+basal,50,15,chosen triple,"(0.4, 0.5)",15.717,38.039
+basal,50,15,manuscript triple,"(0.2, 0.7)",8.8725,21.17
+basal,50,15,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",15.717,38.039
+basal,50,15,rise 20-80 %,rise 20-80 %,6.4216,10.858
+basal,50,15,rise 10-90 %,rise 10-90 %,6.0907,9.2279
+apical,50,15,chosen triple,"(0.4, 0.5)",9.3934,34.179
+apical,50,15,manuscript triple,"(0.2, 0.7)",6.7402,15.233
+apical,50,15,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",9.3934,34.179
+apical,50,15,rise 20-80 %,rise 20-80 %,6.9179,4.4301
+apical,50,15,rise 10-90 %,rise 10-90 %,7.4632,4.7978
+basal,50,16,chosen triple,"(0.5, 0.5)",10.796,33.231
+basal,50,16,manuscript triple,"(0.2, 0.7)",7.1226,13.078
+basal,50,16,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",9.1745,30.749
+basal,50,16,rise 20-80 %,rise 20-80 %,10.69,20.413
+basal,50,16,rise 10-90 %,rise 10-90 %,9.1981,13.844
+apical,50,16,chosen triple,"(0.5, 0.5)",8.0417,31.393
+apical,50,16,manuscript triple,"(0.2, 0.7)",6.1548,15.339
+apical,50,16,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.0119,33.333
+apical,50,16,rise 20-80 %,rise 20-80 %,4.7321,2.9583
+apical,50,16,rise 10-90 %,rise 10-90 %,4.6726,2.7917
+basal,50,17,chosen triple,"(0.6, 0.5)",5.6371,25.127
+basal,50,17,manuscript triple,"(0.2, 0.7)",6.2803,14.642
+basal,50,17,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.5255,20.407
+basal,50,17,rise 20-80 %,rise 20-80 %,7.2087,12.397
+basal,50,17,rise 10-90 %,rise 10-90 %,6.5352,9.7269
+apical,50,17,chosen triple,"(0.4, 0.5)",6.7953,31.017
+apical,50,17,manuscript triple,"(0.2, 0.7)",6.7525,15.515
+apical,50,17,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",6.7953,31.017
+apical,50,17,rise 20-80 %,rise 20-80 %,4.2892,1.8811
+apical,50,17,rise 10-90 %,rise 10-90 %,3.7561,1.6115
+basal,50,18,chosen triple,"(0.6, 0.7)",1.3366,16.566
+basal,50,18,manuscript triple,"(0.2, 0.7)",0.71163,3.2054
+basal,50,18,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0.44554,13.304
+basal,50,18,rise 20-80 %,rise 20-80 %,1.7946,2.0111
+basal,50,18,rise 10-90 %,rise 10-90 %,1.7327,2.104
+apical,50,18,chosen triple,"(0.4, 0.5)",2.2938,31.494
+apical,50,18,manuscript triple,"(0.2, 0.7)",2.9688,8.9625
+apical,50,18,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.2938,31.494
+apical,50,18,rise 20-80 %,rise 20-80 %,2.9625,1.7687
+apical,50,18,rise 10-90 %,rise 10-90 %,3,1.8687
+basal,50,19,chosen triple,"(0.4, 0.5)",6.25,29.412
+basal,50,19,manuscript triple,"(0.2, 0.7)",4.0037,12.754
+basal,50,19,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",6.25,29.412
+basal,50,19,rise 20-80 %,rise 20-80 %,3.0446,4.5111
+basal,50,19,rise 10-90 %,rise 10-90 %,3.2921,5.1671
+apical,50,19,chosen triple,"(0.4, 0.5)",4.3379,31.615
+apical,50,19,manuscript triple,"(0.2, 0.7)",4.3131,11.442
+apical,50,19,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",4.3379,31.615
+apical,50,19,rise 20-80 %,rise 20-80 %,5.6807,3.9109
+apical,50,19,rise 10-90 %,rise 10-90 %,5.3775,3.6757
+basal,200,0,chosen triple,"(0.5, 0.5)",10.977,41.823
+basal,200,0,manuscript triple,"(0.2, 0.7)",10.436,30.645
+basal,200,0,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",8.1641,39.225
+basal,200,0,rise 20-80 %,rise 20-80 %,13.099,41.934
+basal,200,0,rise 10-90 %,rise 10-90 %,12.578,37.24
+apical,200,0,chosen triple,"(0.4, 0.5)",7.8882,45.513
+apical,200,0,manuscript triple,"(0.2, 0.7)",6.0855,24.046
+apical,200,0,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.8882,45.513
+apical,200,0,rise 20-80 %,rise 20-80 %,4.8553,3.7303
+apical,200,0,rise 10-90 %,rise 10-90 %,4.4474,3.3684
+basal,200,1,chosen triple,"(0.4, 0.7)",5.5625,32.784
+basal,200,1,manuscript triple,"(0.2, 0.7)",5.8352,25.227
+basal,200,1,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",4.5909,32.375
+basal,200,1,rise 20-80 %,rise 20-80 %,3.9261,22.006
+basal,200,1,rise 10-90 %,rise 10-90 %,4.1534,18.858
+apical,200,1,chosen triple,"(0.3, 0.5)",7.953,42.867
+apical,200,1,manuscript triple,"(0.2, 0.7)",8.0333,26.583
+apical,200,1,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.3911,42.127
+apical,200,1,rise 20-80 %,rise 20-80 %,7.6548,4.9713
+apical,200,1,rise 10-90 %,rise 10-90 %,7.7408,4.8337
+basal,200,2,chosen triple,"(0.4, 0.5)",15.349,45.717
+basal,200,2,manuscript triple,"(0.2, 0.7)",2.8064,20.368
+basal,200,2,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",15.349,45.717
+basal,200,2,rise 20-80 %,rise 20-80 %,7.1936,33.297
+basal,200,2,rise 10-90 %,rise 10-90 %,2.3652,20.956
+apical,200,2,chosen triple,"(0.4, 0.5)",3.5705,43.335
+apical,200,2,manuscript triple,"(0.2, 0.7)",2.1535,13.292
+apical,200,2,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.5705,43.335
+apical,200,2,rise 20-80 %,rise 20-80 %,3.2921,2.7847
+apical,200,2,rise 10-90 %,rise 10-90 %,3.5644,2.9703
+basal,200,3,chosen triple,"(0.6, 0.5)",4.0404,31.654
+basal,200,3,manuscript triple,"(0.2, 0.7)",7.3232,23.207
+basal,200,3,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",1.8371,26.111
+basal,200,3,rise 20-80 %,rise 20-80 %,8.1503,38.182
+basal,200,3,rise 10-90 %,rise 10-90 %,11.351,36.503
+apical,200,3,chosen triple,"(0.4, 0.5)",5.5548,41.582
+apical,200,3,manuscript triple,"(0.2, 0.7)",8.5906,29.375
+apical,200,3,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",5.5548,41.582
+apical,200,3,rise 20-80 %,rise 20-80 %,7.2577,5.2487
+apical,200,3,rise 10-90 %,rise 10-90 %,6.5306,5.2806
+basal,200,4,chosen triple,"(0.3, 0.5)",17.809,39.923
+basal,200,4,manuscript triple,"(0.2, 0.7)",13.048,30.715
+basal,200,4,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",13.982,42.854
+basal,200,4,rise 20-80 %,rise 20-80 %,12.436,39.774
+basal,200,4,rise 10-90 %,rise 10-90 %,10.941,32.339
+apical,200,4,chosen triple,"(0.4, 0.5)",6.3802,41.888
+apical,200,4,manuscript triple,"(0.2, 0.7)",4.8372,20.664
+apical,200,4,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",6.3802,41.888
+apical,200,4,rise 20-80 %,rise 20-80 %,4.4596,3.5937
+apical,200,4,rise 10-90 %,rise 10-90 %,4.3099,3.3268
+basal,200,5,chosen triple,"(0.6, 0.7)",0.48678,20.403
+basal,200,5,manuscript triple,"(0.2, 0.7)",0.46274,4.6214
+basal,200,5,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0.072115,16.617
+basal,200,5,rise 20-80 %,rise 20-80 %,0.60096,11.304
+basal,200,5,rise 10-90 %,rise 10-90 %,0.625,5.8654
+apical,200,5,chosen triple,"(0.4, 0.5)",1.7112,40.127
+apical,200,5,manuscript triple,"(0.2, 0.7)",2.9248,15.983
+apical,200,5,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",1.7112,40.127
+apical,200,5,rise 20-80 %,rise 20-80 %,3.5862,1.8993
+apical,200,5,rise 10-90 %,rise 10-90 %,3.6165,1.9296
+basal,200,6,chosen triple,"(0.4, 0.5)",5.8432,45.283
+basal,200,6,manuscript triple,"(0.2, 0.7)",11.055,35.831
+basal,200,6,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",5.8432,45.283
+basal,200,6,rise 20-80 %,rise 20-80 %,6.2205,46.191
+basal,200,6,rise 10-90 %,rise 10-90 %,8.75,42.919
+apical,200,6,chosen triple,"(0.4, 0.5)",2.2288,42.258
+apical,200,6,manuscript triple,"(0.2, 0.7)",3.125,16.981
+apical,200,6,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.2288,42.258
+apical,200,6,rise 20-80 %,rise 20-80 %,5.4127,4.316
+apical,200,6,rise 10-90 %,rise 10-90 %,5.2123,4.2866
+basal,200,7,chosen triple,"(0.4, 0.5)",14.281,44.711
+basal,200,7,manuscript triple,"(0.2, 0.7)",22.801,39.717
+basal,200,7,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",14.281,44.711
+basal,200,7,rise 20-80 %,rise 20-80 %,15.814,44.458
+basal,200,7,rise 10-90 %,rise 10-90 %,15.625,40.395
+apical,200,7,chosen triple,"(0.4, 0.5)",10.831,43.402
+apical,200,7,manuscript triple,"(0.2, 0.7)",8.1309,28.768
+apical,200,7,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",10.831,43.402
+apical,200,7,rise 20-80 %,rise 20-80 %,7.9481,5.9257
+apical,200,7,rise 10-90 %,rise 10-90 %,7.8125,5.9257
+basal,200,8,chosen triple,"(0.4, 0.5)",17.772,43.843
+basal,200,8,manuscript triple,"(0.2, 0.7)",23.434,39.542
+basal,200,8,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",17.772,43.843
+basal,200,8,rise 20-80 %,rise 20-80 %,22.927,48.007
+basal,200,8,rise 10-90 %,rise 10-90 %,23.577,45.099
+apical,200,8,chosen triple,"(0.4, 0.5)",11.467,42.45
+apical,200,8,manuscript triple,"(0.2, 0.7)",8.3292,28.045
+apical,200,8,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",11.467,42.45
+apical,200,8,rise 20-80 %,rise 20-80 %,6.0396,4.4059
+apical,200,8,rise 10-90 %,rise 10-90 %,6.1324,4.3317
+basal,200,9,chosen triple,"(0.5, 0.5)",7.6447,45.37
+basal,200,9,manuscript triple,"(0.2, 0.7)",2.9398,12.598
+basal,200,9,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",4.7164,41.157
+basal,200,9,rise 20-80 %,rise 20-80 %,4.1956,26.649
+basal,200,9,rise 10-90 %,rise 10-90 %,3.831,13.802
+apical,200,9,chosen triple,"(0.4, 0.5)",6.7419,43.611
+apical,200,9,manuscript triple,"(0.2, 0.7)",6.2211,24.635
+apical,200,9,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",6.7419,43.611
+apical,200,9,rise 20-80 %,rise 20-80 %,4.6991,3.4491
+apical,200,9,rise 10-90 %,rise 10-90 %,5.0231,3.6285
+basal,200,10,chosen triple,"(0.5, 0.5)",0.95874,28.975
+basal,200,10,manuscript triple,"(0.2, 0.7)",5.7646,26.189
+basal,200,10,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",1.1468,30.534
+basal,200,10,rise 20-80 %,rise 20-80 %,3.0947,33.89
+basal,200,10,rise 10-90 %,rise 10-90 %,5.1032,31.723
+apical,200,10,chosen triple,"(0.4, 0.5)",2.6335,43.143
+apical,200,10,manuscript triple,"(0.2, 0.7)",2.4697,16.371
+apical,200,10,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.6335,43.143
+apical,200,10,rise 20-80 %,rise 20-80 %,4.1141,3.3131
+apical,200,10,rise 10-90 %,rise 10-90 %,3.7257,3.1675
+basal,200,11,chosen triple,"(0.4, 0.7)",12.071,45.78
+basal,200,11,manuscript triple,"(0.2, 0.7)",9.6429,37.714
+basal,200,11,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",9.5417,44.31
+basal,200,11,rise 20-80 %,rise 20-80 %,4.1726,32.22
+basal,200,11,rise 10-90 %,rise 10-90 %,5.0952,30.024
+apical,200,11,chosen triple,"(0.3, 0.5)",7.9928,47.434
+apical,200,11,manuscript triple,"(0.2, 0.7)",7.7103,30.042
+apical,200,11,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.2296,46.256
+apical,200,11,rise 20-80 %,rise 20-80 %,5.643,3.9062
+apical,200,11,rise 10-90 %,rise 10-90 %,5.8233,3.9183
+basal,200,12,chosen triple,"(0.5, 0.5)",5.4773,36.83
+basal,200,12,manuscript triple,"(0.2, 0.7)",2.0398,17.216
+basal,200,12,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.4034,33.648
+basal,200,12,rise 20-80 %,rise 20-80 %,6.9886,35.188
+basal,200,12,rise 10-90 %,rise 10-90 %,5.142,26.364
+apical,200,12,chosen triple,"(0.4, 0.5)",3.4205,42.125
+apical,200,12,manuscript triple,"(0.2, 0.7)",3.3977,17.034
+apical,200,12,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.4205,42.125
+apical,200,12,rise 20-80 %,rise 20-80 %,4.8125,4.0341
+apical,200,12,rise 10-90 %,rise 10-90 %,4.7386,3.858
+basal,200,13,chosen triple,"(0.3, 0.5)",7.2092,39.455
+basal,200,13,manuscript triple,"(0.2, 0.7)",2.1968,24.245
+basal,200,13,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.6757,37.153
+basal,200,13,rise 20-80 %,rise 20-80 %,0.46411,19.134
+basal,200,13,rise 10-90 %,rise 10-90 %,0.48886,13.379
+apical,200,13,chosen triple,"(0.4, 0.5)",3.325,42.756
+apical,200,13,manuscript triple,"(0.2, 0.7)",3.4688,17.863
+apical,200,13,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.325,42.756
+apical,200,13,rise 20-80 %,rise 20-80 %,3.6062,2.375
+apical,200,13,rise 10-90 %,rise 10-90 %,3.7625,2.6375
+basal,200,14,chosen triple,"(0.5, 0.5)",4.8726,37.676
+basal,200,14,manuscript triple,"(0.2, 0.7)",0.50364,5.9709
+basal,200,14,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.6165,35.589
+basal,200,14,rise 20-80 %,rise 20-80 %,1.3107,17.312
+basal,200,14,rise 10-90 %,rise 10-90 %,1.068,8.3434
+apical,200,14,chosen triple,"(0.4, 0.5)",3.3799,43.883
+apical,200,14,manuscript triple,"(0.2, 0.7)",2.6638,14.606
+apical,200,14,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.3799,43.883
+apical,200,14,rise 20-80 %,rise 20-80 %,3.0461,1.699
+apical,200,14,rise 10-90 %,rise 10-90 %,3.1068,1.6383
+basal,200,15,chosen triple,"(0.4, 0.5)",17.751,45.098
+basal,200,15,manuscript triple,"(0.2, 0.7)",9.3321,26.906
+basal,200,15,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",17.751,45.098
+basal,200,15,rise 20-80 %,rise 20-80 %,9.087,31.967
+basal,200,15,rise 10-90 %,rise 10-90 %,6.1275,21.973
+apical,200,15,chosen triple,"(0.4, 0.5)",12.243,44.786
+apical,200,15,manuscript triple,"(0.2, 0.7)",7.5797,28.082
+apical,200,15,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",12.243,44.786
+apical,200,15,rise 20-80 %,rise 20-80 %,7.2978,5.9559
+apical,200,15,rise 10-90 %,rise 10-90 %,7.8738,6.5012
+basal,200,16,chosen triple,"(0.5, 0.5)",9.0271,38.691
+basal,200,16,manuscript triple,"(0.2, 0.7)",3.5142,12.028
+basal,200,16,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",6.5979,34.923
+basal,200,16,rise 20-80 %,rise 20-80 %,10.466,36.279
+basal,200,16,rise 10-90 %,rise 10-90 %,6.9752,24.8
+apical,200,16,chosen triple,"(0.4, 0.5)",7.25,43.363
+apical,200,16,manuscript triple,"(0.2, 0.7)",5.9405,24.304
+apical,200,16,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.25,43.363
+apical,200,16,rise 20-80 %,rise 20-80 %,5.1548,3.9167
+apical,200,16,rise 10-90 %,rise 10-90 %,5.0893,3.4643
+basal,200,17,chosen triple,"(0.6, 0.5)",3.0825,27.949
+basal,200,17,manuscript triple,"(0.2, 0.7)",3.932,17.524
+basal,200,17,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",1.2075,19.023
+basal,200,17,rise 20-80 %,rise 20-80 %,3.125,19.666
+basal,200,17,rise 10-90 %,rise 10-90 %,4.1262,18.392
+apical,200,17,chosen triple,"(0.4, 0.5)",5.5515,40.748
+apical,200,17,manuscript triple,"(0.2, 0.7)",6.9547,26.759
+apical,200,17,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",5.5515,40.748
+apical,200,17,rise 20-80 %,rise 20-80 %,5.9375,3.5355
+apical,200,17,rise 10-90 %,rise 10-90 %,5.3493,3.1189
+basal,200,18,chosen triple,"(0.6, 0.5)",0.43936,20.124
+basal,200,18,manuscript triple,"(0.2, 0.7)",0.12995,3.6015
+basal,200,18,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0.037129,15.86
+basal,200,18,rise 20-80 %,rise 20-80 %,0.3651,11.114
+basal,200,18,rise 10-90 %,rise 10-90 %,0.47649,5.8973
+apical,200,18,chosen triple,"(0.4, 0.5)",2.1375,42.394
+apical,200,18,manuscript triple,"(0.2, 0.7)",2.425,13.75
+apical,200,18,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.1375,42.394
+apical,200,18,rise 20-80 %,rise 20-80 %,2.125,1.875
+apical,200,18,rise 10-90 %,rise 10-90 %,2.4375,2.1313
+basal,200,19,chosen triple,"(0.4, 0.5)",12.42,43.459
+basal,200,19,manuscript triple,"(0.2, 0.7)",13.205,28.868
+basal,200,19,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",12.42,43.459
+basal,200,19,rise 20-80 %,rise 20-80 %,8.6262,36.454
+basal,200,19,rise 10-90 %,rise 10-90 %,6.7017,28.354
+apical,200,19,chosen triple,"(0.4, 0.5)",5.2166,42.649
+apical,200,19,manuscript triple,"(0.2, 0.7)",4.5483,20.693
+apical,200,19,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",5.2166,42.649
+apical,200,19,rise 20-80 %,rise 20-80 %,5.297,3.9851
+apical,200,19,rise 10-90 %,rise 10-90 %,5.1918,4.0037
+basal,800,0,chosen triple,"(0.6, 0.5)",12.376,47.064
+basal,800,0,manuscript triple,"(0.2, 0.7)",9.2122,33.236
+basal,800,0,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.0117,42.467
+basal,800,0,rise 20-80 %,rise 20-80 %,10.319,44.076
+basal,800,0,rise 10-90 %,rise 10-90 %,9.4596,39.102
+apical,800,0,chosen triple,"(0.3, 0.5)",5.1382,55.263
+apical,800,0,manuscript triple,"(0.2, 0.7)",4.9079,36.822
+apical,800,0,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",6.4934,54.75
+apical,800,0,rise 20-80 %,rise 20-80 %,5.0263,4.3289
+apical,800,0,rise 10-90 %,rise 10-90 %,4.4408,3.9474
+basal,800,1,chosen triple,"(0.5, 0.7)",3.0909,35.011
+basal,800,1,manuscript triple,"(0.2, 0.7)",2.8182,26.909
+basal,800,1,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.5398,33.722
+basal,800,1,rise 20-80 %,rise 20-80 %,1.0284,22.625
+basal,800,1,rise 10-90 %,rise 10-90 %,1.5114,21.852
+apical,800,1,chosen triple,"(0.3, 0.5)",6.7202,52.661
+apical,800,1,manuscript triple,"(0.2, 0.7)",7.6261,40.608
+apical,800,1,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",5.6709,50.344
+apical,800,1,rise 20-80 %,rise 20-80 %,8.9048,7.414
+apical,800,1,rise 10-90 %,rise 10-90 %,8.7213,7.5115
+basal,800,2,chosen triple,"(0.5, 0.5)",20.594,54.038
+basal,800,2,manuscript triple,"(0.2, 0.7)",5.2512,27.972
+basal,800,2,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",19.92,53.548
+basal,800,2,rise 20-80 %,rise 20-80 %,16.489,49.743
+basal,800,2,rise 10-90 %,rise 10-90 %,11.789,41.544
+apical,800,2,chosen triple,"(0.4, 0.5)",7.6671,56.188
+apical,800,2,manuscript triple,"(0.2, 0.7)",2.401,25.334
+apical,800,2,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.6671,56.188
+apical,800,2,rise 20-80 %,rise 20-80 %,2.9579,2.9146
+apical,800,2,rise 10-90 %,rise 10-90 %,3.1993,3.1745
+basal,800,3,chosen triple,"(0.6, 0.5)",1.5152,32.936
+basal,800,3,manuscript triple,"(0.2, 0.7)",4.7664,23.681
+basal,800,3,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0.34091,25.631
+basal,800,3,rise 20-80 %,rise 20-80 %,3.7247,40.524
+basal,800,3,rise 10-90 %,rise 10-90 %,6.4457,36.679
+apical,800,3,chosen triple,"(0.3, 0.5)",4.8533,51.008
+apical,800,3,manuscript triple,"(0.2, 0.7)",7.6786,40.886
+apical,800,3,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.8967,50.077
+apical,800,3,rise 20-80 %,rise 20-80 %,7.7997,6.5497
+apical,800,3,rise 10-90 %,rise 10-90 %,7.1301,6.5051
+basal,800,4,chosen triple,"(0.4, 0.5)",17.152,49.749
+basal,800,4,manuscript triple,"(0.2, 0.7)",19.646,42.094
+basal,800,4,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",17.152,49.749
+basal,800,4,rise 20-80 %,rise 20-80 %,17.023,49.594
+basal,800,4,rise 10-90 %,rise 10-90 %,17.687,46.521
+apical,800,4,chosen triple,"(0.3, 0.5)",12.057,55.02
+apical,800,4,manuscript triple,"(0.2, 0.7)",6.6341,37.174
+apical,800,4,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",10.182,52.773
+apical,800,4,rise 20-80 %,rise 20-80 %,5.0781,4.8047
+apical,800,4,rise 10-90 %,rise 10-90 %,5.1107,4.9284
+basal,800,5,chosen triple,"(0.6, 0.5)",0.20433,22.891
+basal,800,5,manuscript triple,"(0.2, 0.7)",0.096154,4.9459
+basal,800,5,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0,18.089
+basal,800,5,rise 20-80 %,rise 20-80 %,0.036058,19.189
+basal,800,5,rise 10-90 %,rise 10-90 %,0.042067,14.153
+apical,800,5,chosen triple,"(0.4, 0.5)",1.6262,49.812
+apical,800,5,manuscript triple,"(0.2, 0.7)",2.943,25.243
+apical,800,5,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",1.6262,49.812
+apical,800,5,rise 20-80 %,rise 20-80 %,3.2039,2.2087
+apical,800,5,rise 10-90 %,rise 10-90 %,3.483,2.2633
+basal,800,6,chosen triple,"(0.3, 0.5)",19.546,56.232
+basal,800,6,manuscript triple,"(0.2, 0.7)",20.849,49.976
+basal,800,6,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",9.375,54.605
+basal,800,6,rise 20-80 %,rise 20-80 %,11.934,56.781
+basal,800,6,rise 10-90 %,rise 10-90 %,16.338,55.696
+apical,800,6,chosen triple,"(0.3, 0.5)",3.2901,56.103
+apical,800,6,manuscript triple,"(0.2, 0.7)",3.2842,33.16
+apical,800,6,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.6651,56.132
+apical,800,6,rise 20-80 %,rise 20-80 %,4.0802,3.4552
+apical,800,6,rise 10-90 %,rise 10-90 %,3.8267,3.7028
+basal,800,7,chosen triple,"(0.4, 0.7)",16.126,47.718
+basal,800,7,manuscript triple,"(0.2, 0.7)",24.593,45.566
+basal,800,7,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",14.564,48.491
+basal,800,7,rise 20-80 %,rise 20-80 %,14.381,47.341
+basal,800,7,rise 10-90 %,rise 10-90 %,14.31,44.34
+apical,800,7,chosen triple,"(0.3, 0.5)",13.52,54.469
+apical,800,7,manuscript triple,"(0.2, 0.7)",11.739,44.658
+apical,800,7,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",12.182,51.568
+apical,800,7,rise 20-80 %,rise 20-80 %,9.092,7.9245
+apical,800,7,rise 10-90 %,rise 10-90 %,8.8502,8.3078
+basal,800,8,chosen triple,"(0.4, 0.5)",17.302,47.197
+basal,800,8,manuscript triple,"(0.2, 0.7)",24.307,43.478
+basal,800,8,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",17.302,47.197
+basal,800,8,rise 20-80 %,rise 20-80 %,19.759,48.589
+basal,800,8,rise 10-90 %,rise 10-90 %,20.161,45.996
+apical,800,8,chosen triple,"(0.3, 0.5)",14.394,54.115
+apical,800,8,manuscript triple,"(0.2, 0.7)",11.714,44.028
+apical,800,8,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",12.884,51.324
+apical,800,8,rise 20-80 %,rise 20-80 %,7.0978,6.0087
+apical,800,8,rise 10-90 %,rise 10-90 %,7.073,6.3985
+basal,800,9,chosen triple,"(0.5, 0.5)",6.2442,50.133
+basal,800,9,manuscript triple,"(0.2, 0.7)",1.0359,12.512
+basal,800,9,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.8877,45.11
+basal,800,9,rise 20-80 %,rise 20-80 %,1.2789,34.606
+basal,800,9,rise 10-90 %,rise 10-90 %,0.8912,18.802
+apical,800,9,chosen triple,"(0.4, 0.5)",5.9201,51.8
+apical,800,9,manuscript triple,"(0.2, 0.7)",5.3414,35.457
+apical,800,9,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",5.9201,51.8
+apical,800,9,rise 20-80 %,rise 20-80 %,5.4282,3.9699
+apical,800,9,rise 10-90 %,rise 10-90 %,5.7523,4.3229
+basal,800,10,chosen triple,"(0.6, 0.5)",2.0692,36.159
+basal,800,10,manuscript triple,"(0.2, 0.7)",11.098,38.744
+basal,800,10,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",1.7294,37.209
+basal,800,10,rise 20-80 %,rise 20-80 %,3.4769,43.993
+basal,800,10,rise 10-90 %,rise 10-90 %,5.807,41.972
+apical,800,10,chosen triple,"(0.3, 0.5)",3.2646,54.49
+apical,800,10,manuscript triple,"(0.2, 0.7)",2.7973,30.358
+apical,800,10,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.7245,55.309
+apical,800,10,rise 20-80 %,rise 20-80 %,3.3859,3.0947
+apical,800,10,rise 10-90 %,rise 10-90 %,3.0643,3.0643
+basal,800,11,chosen triple,"(0.4, 0.7)",12.732,50.036
+basal,800,11,manuscript triple,"(0.2, 0.7)",9.75,41.732
+basal,800,11,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",9.4405,47.988
+basal,800,11,rise 20-80 %,rise 20-80 %,1.4107,33.857
+basal,800,11,rise 10-90 %,rise 10-90 %,2.3988,33.94
+apical,800,11,chosen triple,"(0.3, 0.5)",8.6959,58.768
+apical,800,11,manuscript triple,"(0.2, 0.7)",7.1394,45.673
+apical,800,11,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",6.9952,54.946
+apical,800,11,rise 20-80 %,rise 20-80 %,5.2043,4.0805
+apical,800,11,rise 10-90 %,rise 10-90 %,5.5709,4.3089
+basal,800,12,chosen triple,"(0.6, 0.5)",8.9716,44.091
+basal,800,12,manuscript triple,"(0.2, 0.7)",2.6136,27.795
+basal,800,12,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.7273,39.824
+basal,800,12,rise 20-80 %,rise 20-80 %,8.9943,45.597
+basal,800,12,rise 10-90 %,rise 10-90 %,7.8523,38.426
+apical,800,12,chosen triple,"(0.4, 0.5)",3.6307,52.977
+apical,800,12,manuscript triple,"(0.2, 0.7)",3.5057,30.994
+apical,800,12,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.6307,52.977
+apical,800,12,rise 20-80 %,rise 20-80 %,5.1534,4.1193
+apical,800,12,rise 10-90 %,rise 10-90 %,4.875,4.0909
+basal,800,13,chosen triple,"(0.3, 0.5)",11.658,45.285
+basal,800,13,manuscript triple,"(0.2, 0.7)",2.9332,34.226
+basal,800,13,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",5.396,42.871
+basal,800,13,rise 20-80 %,rise 20-80 %,0.27847,29.016
+basal,800,13,rise 10-90 %,rise 10-90 %,0.61262,28.094
+apical,800,13,chosen triple,"(0.3, 0.5)",4.9375,56.756
+apical,800,13,manuscript triple,"(0.2, 0.7)",4.0812,34.331
+apical,800,13,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.8875,54.487
+apical,800,13,rise 20-80 %,rise 20-80 %,3.15,2.7125
+apical,800,13,rise 10-90 %,rise 10-90 %,3.3938,2.8938
+basal,800,14,chosen triple,"(0.5, 0.5)",7.0449,47.015
+basal,800,14,manuscript triple,"(0.2, 0.7)",0.091019,6.8325
+basal,800,14,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",4.2718,43.028
+basal,800,14,rise 20-80 %,rise 20-80 %,4.5692,36.383
+basal,800,14,rise 10-90 %,rise 10-90 %,1.3835,22.907
+apical,800,14,chosen triple,"(0.4, 0.5)",3.8289,54.284
+apical,800,14,manuscript triple,"(0.2, 0.7)",2.5789,25.473
+apical,800,14,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.8289,54.284
+apical,800,14,rise 20-80 %,rise 20-80 %,2.8823,1.9539
+apical,800,14,rise 10-90 %,rise 10-90 %,2.9005,2.0206
+basal,800,15,chosen triple,"(0.5, 0.5)",18.364,50.38
+basal,800,15,manuscript triple,"(0.2, 0.7)",7.7145,27.574
+basal,800,15,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",18.156,49.167
+basal,800,15,rise 20-80 %,rise 20-80 %,10.772,40.208
+basal,800,15,rise 10-90 %,rise 10-90 %,7.1569,30.76
+apical,800,15,chosen triple,"(0.3, 0.5)",12.071,55.172
+apical,800,15,manuscript triple,"(0.2, 0.7)",7.7941,40.993
+apical,800,15,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",14.216,53.37
+apical,800,15,rise 20-80 %,rise 20-80 %,8.0699,6.7034
+apical,800,15,rise 10-90 %,rise 10-90 %,8.3456,6.9914
+basal,800,16,chosen triple,"(0.5, 0.5)",7.2288,42.046
+basal,800,16,manuscript triple,"(0.2, 0.7)",1.1439,10.183
+basal,800,16,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",5.2358,37.742
+basal,800,16,rise 20-80 %,rise 20-80 %,7.3231,38.414
+basal,800,16,rise 10-90 %,rise 10-90 %,5.9434,30.354
+apical,800,16,chosen triple,"(0.4, 0.5)",6.119,51.708
+apical,800,16,manuscript triple,"(0.2, 0.7)",4.6786,35.065
+apical,800,16,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",6.119,51.708
+apical,800,16,rise 20-80 %,rise 20-80 %,5.5238,4.5
+apical,800,16,rise 10-90 %,rise 10-90 %,5.1131,4.4524
+basal,800,17,chosen triple,"(0.6, 0.5)",1.3896,27.112
+basal,800,17,manuscript triple,"(0.2, 0.7)",1.7172,19.684
+basal,800,17,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0.26092,17.118
+basal,800,17,rise 20-80 %,rise 20-80 %,0.53398,19.144
+basal,800,17,rise 10-90 %,rise 10-90 %,0.97694,17.955
+apical,800,17,chosen triple,"(0.3, 0.5)",4.2279,51.483
+apical,800,17,manuscript triple,"(0.2, 0.7)",6.6422,41.71
+apical,800,17,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",3.7132,49.363
+apical,800,17,rise 20-80 %,rise 20-80 %,5.8946,3.9706
+apical,800,17,rise 10-90 %,rise 10-90 %,5.7659,4.0441
+basal,800,18,chosen triple,"(0.6, 0.5)",0.14233,23.218
+basal,800,18,manuscript triple,"(0.2, 0.7)",0.012376,3.9109
+basal,800,18,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0,17.939
+basal,800,18,rise 20-80 %,rise 20-80 %,0.0061881,17.748
+basal,800,18,rise 10-90 %,rise 10-90 %,0.018564,13.416
+apical,800,18,chosen triple,"(0.4, 0.5)",2.0063,52.438
+apical,800,18,manuscript triple,"(0.2, 0.7)",2.55,21.856
+apical,800,18,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.0063,52.438
+apical,800,18,rise 20-80 %,rise 20-80 %,2.5188,2.3563
+apical,800,18,rise 10-90 %,rise 10-90 %,2.2812,2.325
+basal,800,19,chosen triple,"(0.4, 0.5)",16.696,51.535
+basal,800,19,manuscript triple,"(0.2, 0.7)",20.972,45.557
+basal,800,19,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",16.696,51.535
+basal,800,19,rise 20-80 %,rise 20-80 %,14.845,48.391
+basal,800,19,rise 10-90 %,rise 10-90 %,12.791,42.772
+apical,800,19,chosen triple,"(0.3, 0.5)",8.2302,54.511
+apical,800,19,manuscript triple,"(0.2, 0.7)",5.4084,35.724
+apical,800,19,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",8.6943,53.67
+apical,800,19,rise 20-80 %,rise 20-80 %,4.8329,3.62
+apical,800,19,rise 10-90 %,rise 10-90 %,5.0124,3.7129
+basal,inf,0,chosen triple,"(0.6, 0.5)",11.562,55.26
+basal,inf,0,manuscript triple,"(0.2, 0.7)",6.3021,34.01
+basal,inf,0,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",5.6771,45.469
+basal,inf,0,rise 20-80 %,rise 20-80 %,9.1146,45.26
+basal,inf,0,rise 10-90 %,rise 10-90 %,8.2812,40.052
+apical,inf,0,chosen triple,"(0.6, 0.5)",11.474,98.526
+apical,inf,0,manuscript triple,"(0.2, 0.7)",6.3158,74.895
+apical,inf,0,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",5.5789,97.263
+apical,inf,0,rise 20-80 %,rise 20-80 %,8.8421,73.789
+apical,inf,0,rise 10-90 %,rise 10-90 %,7.6316,69.263
+basal,inf,1,chosen triple,"(0.6, 0.7)",2.0455,37.318
+basal,inf,1,manuscript triple,"(0.2, 0.7)",0.81818,28.773
+basal,inf,1,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",1.6364,33.909
+basal,inf,1,rise 20-80 %,rise 20-80 %,0.045455,21.591
+basal,inf,1,rise 10-90 %,rise 10-90 %,0.22727,21.682
+apical,inf,1,chosen triple,"(0.6, 0.5)",0.87156,97.064
+apical,inf,1,manuscript triple,"(0.2, 0.7)",0.50459,71.468
+apical,inf,1,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",1.0092,95.459
+apical,inf,1,rise 20-80 %,rise 20-80 %,0.045872,57.018
+apical,inf,1,rise 10-90 %,rise 10-90 %,0.22936,55.229
+basal,inf,2,chosen triple,"(0.5, 0.5)",24.216,63.088
+basal,inf,2,manuscript triple,"(0.2, 0.7)",6.2745,32.353
+basal,inf,2,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",22.255,59.902
+basal,inf,2,rise 20-80 %,rise 20-80 %,23.48,54.216
+basal,inf,2,rise 10-90 %,rise 10-90 %,16.225,48.873
+apical,inf,2,chosen triple,"(0.6, 0.5)",21.04,98.218
+apical,inf,2,manuscript triple,"(0.2, 0.7)",5.7426,72.97
+apical,inf,2,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",21.782,96.584
+apical,inf,2,rise 20-80 %,rise 20-80 %,23.614,87.178
+apical,inf,2,rise 10-90 %,rise 10-90 %,16.337,82.327
+basal,inf,3,chosen triple,"(0.6, 0.5)",0.35354,37.121
+basal,inf,3,manuscript triple,"(0.2, 0.7)",3.0303,23.434
+basal,inf,3,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0,25.96
+basal,inf,3,rise 20-80 %,rise 20-80 %,1.7677,40.101
+basal,inf,3,rise 10-90 %,rise 10-90 %,3.7879,36.01
+apical,inf,3,chosen triple,"(0.6, 0.5)",0.35714,95.969
+apical,inf,3,manuscript triple,"(0.2, 0.7)",2.1939,68.724
+apical,inf,3,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0,92.704
+apical,inf,3,rise 20-80 %,rise 20-80 %,1.8367,71.633
+apical,inf,3,rise 10-90 %,rise 10-90 %,4.0816,67.398
+basal,inf,4,chosen triple,"(0.5, 0.7)",18.093,55.876
+basal,inf,4,manuscript triple,"(0.2, 0.7)",22.113,47.99
+basal,inf,4,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",19.588,55.206
+basal,inf,4,rise 20-80 %,rise 20-80 %,18.093,52.423
+basal,inf,4,rise 10-90 %,rise 10-90 %,18.247,50.206
+apical,inf,4,chosen triple,"(0.5, 0.5)",15.313,96.146
+apical,inf,4,manuscript triple,"(0.2, 0.7)",21.771,79.74
+apical,inf,4,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",18.385,95.469
+apical,inf,4,rise 20-80 %,rise 20-80 %,15.937,76.562
+apical,inf,4,rise 10-90 %,rise 10-90 %,17.083,75.99
+basal,inf,5,chosen triple,"(0.6, 0.5)",0.19231,26.394
+basal,inf,5,manuscript triple,"(0.2, 0.7)",0,4.4231
+basal,inf,5,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0,18.798
+basal,inf,5,rise 20-80 %,rise 20-80 %,0,20.721
+basal,inf,5,rise 10-90 %,rise 10-90 %,0,16.731
+apical,inf,5,chosen triple,"(0.6, 0.5)",0.29126,96.942
+apical,inf,5,manuscript triple,"(0.2, 0.7)",0,60.146
+apical,inf,5,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0,94.709
+apical,inf,5,rise 20-80 %,rise 20-80 %,0,55.243
+apical,inf,5,rise 10-90 %,rise 10-90 %,0,49.515
+basal,inf,6,chosen triple,"(0.25, 0.5)",25.66,59.764
+basal,inf,6,manuscript triple,"(0.2, 0.7)",23.726,54.434
+basal,inf,6,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",11.604,60.236
+basal,inf,6,rise 20-80 %,rise 20-80 %,13.915,58.302
+basal,inf,6,rise 10-90 %,rise 10-90 %,18.066,57.783
+apical,inf,6,chosen triple,"(0.6, 0.7)",7.8774,98.396
+apical,inf,6,manuscript triple,"(0.2, 0.7)",23.443,82.877
+apical,inf,6,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",11.84,97.453
+apical,inf,6,rise 20-80 %,rise 20-80 %,14.34,83.679
+apical,inf,6,rise 10-90 %,rise 10-90 %,18.868,83.019
+basal,inf,7,chosen triple,"(0.15, 0.7)",33.443,50.849
+basal,inf,7,manuscript triple,"(0.2, 0.7)",25.519,49.057
+basal,inf,7,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",14.906,53.774
+basal,inf,7,rise 20-80 %,rise 20-80 %,11.604,48.821
+basal,inf,7,rise 10-90 %,rise 10-90 %,11.462,45.755
+apical,inf,7,chosen triple,"(0.6, 0.5)",13.915,98.349
+apical,inf,7,manuscript triple,"(0.2, 0.7)",25.047,82.972
+apical,inf,7,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",14.198,97.358
+apical,inf,7,rise 20-80 %,rise 20-80 %,10.896,75.613
+apical,inf,7,rise 10-90 %,rise 10-90 %,11.981,73.255
+basal,inf,8,chosen triple,"(0.5, 0.7)",16.485,54.059
+basal,inf,8,manuscript triple,"(0.2, 0.7)",24.406,46.188
+basal,inf,8,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",17.178,52.178
+basal,inf,8,rise 20-80 %,rise 20-80 %,17.129,49.406
+basal,inf,8,rise 10-90 %,rise 10-90 %,16.683,47.178
+apical,inf,8,chosen triple,"(0.5, 0.5)",15.446,97.178
+apical,inf,8,manuscript triple,"(0.2, 0.7)",23.96,78.861
+apical,inf,8,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",15.545,96.485
+apical,inf,8,rise 20-80 %,rise 20-80 %,15.644,76.188
+apical,inf,8,rise 10-90 %,rise 10-90 %,16.089,74.109
+basal,inf,9,chosen triple,"(0.6, 0.5)",7.2222,62.083
+basal,inf,9,manuscript triple,"(0.2, 0.7)",0,10.926
+basal,inf,9,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",1.713,51.296
+basal,inf,9,rise 20-80 %,rise 20-80 %,0,39.352
+basal,inf,9,rise 10-90 %,rise 10-90 %,0,22.5
+apical,inf,9,chosen triple,"(0.6, 0.5)",6.9444,99.213
+apical,inf,9,manuscript triple,"(0.2, 0.7)",0,66.343
+apical,inf,9,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",1.4815,97.824
+apical,inf,9,rise 20-80 %,rise 20-80 %,0,80.463
+apical,inf,9,rise 10-90 %,rise 10-90 %,0,65.463
+basal,inf,10,chosen triple,"(0.6, 0.5)",3.2524,47.767
+basal,inf,10,manuscript triple,"(0.2, 0.7)",18.252,44.563
+basal,inf,10,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",2.6699,44.369
+basal,inf,10,rise 20-80 %,rise 20-80 %,6.0194,49.223
+basal,inf,10,rise 10-90 %,rise 10-90 %,7.233,46.311
+apical,inf,10,chosen triple,"(0.6, 0.5)",4.7087,98.301
+apical,inf,10,manuscript triple,"(0.2, 0.7)",19.417,78.592
+apical,inf,10,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",4.3204,96.893
+apical,inf,10,rise 20-80 %,rise 20-80 %,5.5825,78.981
+apical,inf,10,rise 10-90 %,rise 10-90 %,7.0388,75.68
+basal,inf,11,chosen triple,"(0.4, 0.7)",13.238,55.476
+basal,inf,11,manuscript triple,"(0.2, 0.7)",9.4762,42.571
+basal,inf,11,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",8.7143,51.857
+basal,inf,11,rise 20-80 %,rise 20-80 %,0.19048,32.524
+basal,inf,11,rise 10-90 %,rise 10-90 %,0.66667,33.952
+apical,inf,11,chosen triple,"(0.4, 0.7)",12.933,97.26
+apical,inf,11,manuscript triple,"(0.2, 0.7)",9.4712,81.923
+apical,inf,11,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",8.2212,97.356
+apical,inf,11,rise 20-80 %,rise 20-80 %,0.14423,66.587
+apical,inf,11,rise 10-90 %,rise 10-90 %,0.76923,67.74
+basal,inf,12,chosen triple,"(0.6, 0.5)",11.136,57.227
+basal,inf,12,manuscript triple,"(0.2, 0.7)",4.2727,34.273
+basal,inf,12,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",4.3636,48.045
+basal,inf,12,rise 20-80 %,rise 20-80 %,9.5,50.318
+basal,inf,12,rise 10-90 %,rise 10-90 %,8.4091,42.318
+apical,inf,12,chosen triple,"(0.6, 0.5)",10.818,98.227
+apical,inf,12,manuscript triple,"(0.2, 0.7)",4.3636,82.273
+apical,inf,12,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",4.5,97.727
+apical,inf,12,rise 20-80 %,rise 20-80 %,9.4545,80.409
+apical,inf,12,rise 10-90 %,rise 10-90 %,7.6364,74.136
+basal,inf,13,chosen triple,"(0.5, 0.7)",5.9406,47.673
+basal,inf,13,manuscript triple,"(0.2, 0.7)",5.6931,39.95
+basal,inf,13,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",7.8713,47.772
+basal,inf,13,rise 20-80 %,rise 20-80 %,0.14851,31.386
+basal,inf,13,rise 10-90 %,rise 10-90 %,0.79208,31.584
+apical,inf,13,chosen triple,"(0.5, 0.7)",7.45,96.75
+apical,inf,13,manuscript triple,"(0.2, 0.7)",6.4,78.85
+apical,inf,13,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",9.85,96.3
+apical,inf,13,rise 20-80 %,rise 20-80 %,0.25,65.85
+apical,inf,13,rise 10-90 %,rise 10-90 %,1.4,65.8
+basal,inf,14,chosen triple,"(0.6, 0.5)",10.485,59.126
+basal,inf,14,manuscript triple,"(0.2, 0.7)",0,6.7961
+basal,inf,14,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",5,50.485
+basal,inf,14,rise 20-80 %,rise 20-80 %,5.0971,44.612
+basal,inf,14,rise 10-90 %,rise 10-90 %,3.7379,29.126
+apical,inf,14,chosen triple,"(0.6, 0.5)",9.0291,98.883
+apical,inf,14,manuscript triple,"(0.2, 0.7)",0,65.534
+apical,inf,14,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",5.0485,97.913
+apical,inf,14,rise 20-80 %,rise 20-80 %,5.1456,82.233
+apical,inf,14,rise 10-90 %,rise 10-90 %,3.7379,68.495
+basal,inf,15,chosen triple,"(0.6, 0.7)",17.843,57.255
+basal,inf,15,manuscript triple,"(0.2, 0.7)",5.9314,29.216
+basal,inf,15,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",18.824,53.725
+basal,inf,15,rise 20-80 %,rise 20-80 %,9.7059,43.088
+basal,inf,15,rise 10-90 %,rise 10-90 %,7.7941,37.451
+apical,inf,15,chosen triple,"(0.6, 0.7)",16.078,98.039
+apical,inf,15,manuscript triple,"(0.2, 0.7)",5.2451,71.176
+apical,inf,15,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",18.088,96.814
+apical,inf,15,rise 20-80 %,rise 20-80 %,9.3137,78.725
+apical,inf,15,rise 10-90 %,rise 10-90 %,7.3529,72.206
+basal,inf,16,chosen triple,"(0.6, 0.5)",6.6509,49.387
+basal,inf,16,manuscript triple,"(0.2, 0.7)",0,6.0849
+basal,inf,16,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",4.1981,41.226
+basal,inf,16,rise 20-80 %,rise 20-80 %,5.3774,41.038
+basal,inf,16,rise 10-90 %,rise 10-90 %,4.8113,32.736
+apical,inf,16,chosen triple,"(0.6, 0.5)",5.7619,98.333
+apical,inf,16,manuscript triple,"(0.2, 0.7)",0,64.905
+apical,inf,16,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",4,97.143
+apical,inf,16,rise 20-80 %,rise 20-80 %,5.619,80.714
+apical,inf,16,rise 10-90 %,rise 10-90 %,4.4286,73.476
+basal,inf,17,chosen triple,"(0.6, 0.5)",0.14563,28.689
+basal,inf,17,manuscript triple,"(0.2, 0.7)",0,20.34
+basal,inf,17,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0,15.68
+basal,inf,17,rise 20-80 %,rise 20-80 %,0,18.058
+basal,inf,17,rise 10-90 %,rise 10-90 %,0.048544,16.99
+apical,inf,17,chosen triple,"(0.6, 0.5)",0.19608,98.186
+apical,inf,17,manuscript triple,"(0.2, 0.7)",0,74.118
+apical,inf,17,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0,96.667
+apical,inf,17,rise 20-80 %,rise 20-80 %,0.04902,54.951
+apical,inf,17,rise 10-90 %,rise 10-90 %,0.098039,55.049
+basal,inf,18,chosen triple,"(0.6, 0.5)",0.09901,25.446
+basal,inf,18,manuscript triple,"(0.2, 0.7)",0,3.8119
+basal,inf,18,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0,16.782
+basal,inf,18,rise 20-80 %,rise 20-80 %,0,18.96
+basal,inf,18,rise 10-90 %,rise 10-90 %,0,15.891
+apical,inf,18,chosen triple,"(0.6, 0.5)",0.4,97.45
+apical,inf,18,manuscript triple,"(0.2, 0.7)",0,62.1
+apical,inf,18,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",0,95.45
+apical,inf,18,rise 20-80 %,rise 20-80 %,0,54.85
+apical,inf,18,rise 10-90 %,rise 10-90 %,0,49.2
+basal,inf,19,chosen triple,"(0.5, 0.5)",19.604,60
+basal,inf,19,manuscript triple,"(0.2, 0.7)",22.079,54.01
+basal,inf,19,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",18.861,56.98
+basal,inf,19,rise 20-80 %,rise 20-80 %,16.881,50.99
+basal,inf,19,rise 10-90 %,rise 10-90 %,14.653,46.832
+apical,inf,19,chosen triple,"(0.6, 0.5)",18.713,97.574
+apical,inf,19,manuscript triple,"(0.2, 0.7)",21.535,83.663
+apical,inf,19,"0.2, 0.4, 0.6 per ms","(0.4, 0.5)",18.812,96.337
+apical,inf,19,rise 20-80 %,rise 20-80 %,15.594,76.98
+apical,inf,19,rise 10-90 %,rise 10-90 %,14.307,73.168

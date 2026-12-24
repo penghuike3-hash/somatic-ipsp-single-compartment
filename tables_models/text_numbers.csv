@@ -1,0 +1,37 @@
+quantity,rates,value
+"compartment above R=1.01, basal, %",slow,31.899
+"compartment above R=1, basal, %",slow,43.333
+"compartment above R=1.01, apical, %",slow,32.141
+"compartment above R=1, apical, %",slow,43.333
+decay x2.3: spread R_f,slow,1.2436
+decay x2.3: contrast / 2 ln R_f,slow,0.16849
+decay x2.3: contrast,slow,0.073474
+decay x6.3: spread R_f,slow,1.615
+decay x6.3: contrast / 2 ln R_f,slow,0.19067
+decay x6.3: contrast,slow,0.1828
+rise x6: spread R_f,slow,1.077
+rise x6: contrast / 2 ln R_f,slow,-0.19413
+rise x6: contrast,slow,-0.028817
+"SD of ln curvature of the ten waveforms, all",slow,0.048401
+"SD of ln curvature of the ten waveforms, only decays and weights differ",slow,0.049782
+"SD of ln curvature of the ten waveforms, only rise differs",slow,0.0041779
+"compartment above R=1.01, basal, %",fast,3.3064
+"compartment above R=1, basal, %",fast,11.106
+"compartment above R=1.01, apical, %",fast,3.3062
+"compartment above R=1, apical, %",fast,11.111
+decay x2.3: spread R_f,fast,1.1597
+decay x2.3: contrast / 2 ln R_f,fast,0.13831
+decay x2.3: contrast,fast,0.040974
+decay x6.3: spread R_f,fast,1.3365
+decay x6.3: contrast / 2 ln R_f,fast,0.15936
+decay x6.3: contrast,fast,0.092447
+rise x6: spread R_f,fast,1.1569
+rise x6: contrast / 2 ln R_f,fast,0.0095459
+rise x6: contrast,fast,0.0027828
+"SD of ln curvature of the ten waveforms, all",fast,0.022262
+"SD of ln curvature of the ten waveforms, only decays and weights differ",fast,0.022794
+"SD of ln curvature of the ten waveforms, only rise differs",fast,0.0010741
+"median contrast on the longest path, basal",slow,0.075279
+"median contrast on the longest path, apical",slow,0.1844
+"median contrast on the longest path, basal",fast,0.048996
+"median contrast on the longest path, apical",fast,0.15183

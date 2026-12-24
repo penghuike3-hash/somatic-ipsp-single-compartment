@@ -1,0 +1,13 @@
+path,leak_scale,changed,cells,q10,q25,median,q75,above_1p5,above_2,not_reached
+apical,0.5,decay,205,2.8429,4.3232,6.3392,9.3356,204,201,44
+apical,0.5,rise,205,inf,inf,inf,inf,205,205,205
+apical,1,decay,205,2.8404,4.2901,6.313,9.3022,204,201,44
+apical,1,rise,205,inf,inf,inf,inf,205,205,205
+apical,2,decay,205,2.8522,4.3128,6.3273,9.3402,204,201,45
+apical,2,rise,205,inf,inf,inf,inf,205,205,205
+basal,0.5,decay,206,1.6235,1.9691,2.3129,2.9064,196,148,0
+basal,0.5,rise,206,inf,inf,inf,inf,204,204,204
+basal,1,decay,206,1.6181,1.9583,2.3053,2.8983,196,148,0
+basal,1,rise,206,inf,inf,inf,inf,204,204,204
+basal,2,decay,206,1.6251,1.9633,2.3162,2.9056,196,151,0
+basal,2,rise,206,inf,inf,inf,inf,204,204,204

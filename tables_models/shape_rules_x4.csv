@@ -1,0 +1,9 @@
+path,rule,auc,cutoff_5pct,compartment_pct_at_5,compartment_pct_at_10,tree_pct_at_5,tree_pct_at_10
+basal,distal response wider,0.74099,1.5896,4.9946,9.9946,33.414,41.084
+basal,distal response rises more slowly,0.87391,1.6835,4.9946,9.9946,56.489,67.648
+basal,"both, linear discriminant",0.87605,1.2577,4.9946,9.9946,58.204,68.581
+basal,"transform contrast, onsets within 2 ms",0.83445,1.0467,4.9946,9.9946,52.238,59.741
+apical,distal response wider,0.68955,1.5846,4.9973,9.9946,23.1,29.767
+apical,distal response rises more slowly,0.94477,1.6982,4.9973,9.9946,72.407,82.97
+apical,"both, linear discriminant",0.94508,1.8972,4.9973,9.9946,72.163,82.949
+apical,"transform contrast, onsets within 2 ms",0.94669,1.0467,4.9973,9.9946,80.526,84.596

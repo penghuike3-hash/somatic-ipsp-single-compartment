@@ -1,0 +1,73 @@
+path,conductance,pairs,rule,labels,tree_pct
+basal,x1,200,"contrast, slow rates",true order,22.76
+basal,x1,200,"contrast, fast rates",true order,35.96
+basal,x1,200,rise 20-80 %,true order,30.69
+basal,x1,200,"contrast, slow rates",exchanged,2.02
+basal,x1,200,"contrast, fast rates",exchanged,3.992
+basal,x1,200,rise 20-80 %,exchanged,1.216
+basal,x1,800,"contrast, slow rates",true order,27.54
+basal,x1,800,"contrast, fast rates",true order,40.61
+basal,x1,800,rise 20-80 %,true order,38.89
+basal,x1,800,"contrast, slow rates",exchanged,1.073
+basal,x1,800,"contrast, fast rates",exchanged,2.081
+basal,x1,800,rise 20-80 %,exchanged,0.6857
+basal,x1,inf,"contrast, slow rates",true order,32.12
+basal,x1,inf,"contrast, fast rates",true order,45.68
+basal,x1,inf,rise 20-80 %,true order,44.06
+basal,x1,inf,"contrast, slow rates",exchanged,0.2265
+basal,x1,inf,"contrast, fast rates",exchanged,0.09709
+basal,x1,inf,rise 20-80 %,exchanged,0.6041
+apical,x1,200,"contrast, slow rates",true order,36.67
+apical,x1,200,"contrast, fast rates",true order,45.14
+apical,x1,200,rise 20-80 %,true order,21.59
+apical,x1,200,"contrast, slow rates",exchanged,5.299
+apical,x1,200,"contrast, fast rates",exchanged,8.863
+apical,x1,200,rise 20-80 %,exchanged,2.883
+apical,x1,800,"contrast, slow rates",true order,47.89
+apical,x1,800,"contrast, fast rates",true order,53.92
+apical,x1,800,rise 20-80 %,true order,36.57
+apical,x1,800,"contrast, slow rates",exchanged,4.415
+apical,x1,800,"contrast, fast rates",exchanged,8.999
+apical,x1,800,rise 20-80 %,exchanged,1.505
+apical,x1,inf,"contrast, slow rates",true order,75.91
+apical,x1,inf,"contrast, fast rates",true order,96.03
+apical,x1,inf,rise 20-80 %,true order,76.3
+apical,x1,inf,"contrast, slow rates",exchanged,0.01626
+apical,x1,inf,"contrast, fast rates",exchanged,0
+apical,x1,inf,rise 20-80 %,exchanged,0.04336
+basal,x4,200,"contrast, slow rates",true order,47.93
+basal,x4,200,"contrast, fast rates",true order,51.3
+basal,x4,200,rise 20-80 %,true order,62.75
+basal,x4,200,"contrast, slow rates",exchanged,0.563
+basal,x4,200,"contrast, fast rates",exchanged,1.384
+basal,x4,200,rise 20-80 %,exchanged,0.2353
+basal,x4,800,"contrast, slow rates",true order,50.57
+basal,x4,800,"contrast, fast rates",true order,54.08
+basal,x4,800,rise 20-80 %,true order,65.01
+basal,x4,800,"contrast, slow rates",exchanged,0.2178
+basal,x4,800,"contrast, fast rates",exchanged,0.5407
+basal,x4,800,rise 20-80 %,exchanged,0.2319
+basal,x4,inf,"contrast, slow rates",true order,52.29
+basal,x4,inf,"contrast, fast rates",true order,56.46
+basal,x4,inf,rise 20-80 %,true order,66.16
+basal,x4,inf,"contrast, slow rates",exchanged,0.05394
+basal,x4,inf,"contrast, fast rates",exchanged,0
+basal,x4,inf,rise 20-80 %,exchanged,0.2211
+apical,x4,200,"contrast, slow rates",true order,56.23
+apical,x4,200,"contrast, fast rates",true order,57.67
+apical,x4,200,rise 20-80 %,true order,50.26
+apical,x4,200,"contrast, slow rates",exchanged,3.859
+apical,x4,200,"contrast, fast rates",exchanged,9.033
+apical,x4,200,rise 20-80 %,exchanged,1.05
+apical,x4,800,"contrast, slow rates",true order,64.3
+apical,x4,800,"contrast, fast rates",true order,66.28
+apical,x4,800,rise 20-80 %,true order,62.64
+apical,x4,800,"contrast, slow rates",exchanged,2.928
+apical,x4,800,"contrast, fast rates",exchanged,7.762
+apical,x4,800,rise 20-80 %,exchanged,0.7019
+apical,x4,inf,"contrast, slow rates",true order,80.48
+apical,x4,inf,"contrast, fast rates",true order,96.66
+apical,x4,inf,rise 20-80 %,true order,81.44
+apical,x4,inf,"contrast, slow rates",exchanged,0.00542
+apical,x4,inf,"contrast, fast rates",exchanged,0
+apical,x4,inf,rise 20-80 %,exchanged,0.00542

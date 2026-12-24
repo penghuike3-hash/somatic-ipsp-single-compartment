@@ -1,0 +1,105 @@
+path,rule,compartment_pct,tree_pct
+basal,distal response wider,0,3.0043
+basal,distal response wider,0.49622,4.1478
+basal,distal response wider,0.99784,5.6419
+basal,distal response wider,1.9957,10.701
+basal,distal response wider,2.9989,13.544
+basal,distal response wider,4.9946,17.325
+basal,distal response wider,7.4973,21.624
+basal,distal response wider,9.9946,24.606
+basal,distal response wider,14.995,32.913
+basal,distal response wider,19.995,40.394
+basal,distal response wider,29.995,52.373
+basal,distal response wider,39.995,60.448
+basal,distal response wider,49.995,70.496
+basal,distal response rises more slowly,0,3.247
+basal,distal response rises more slowly,0.49622,17.233
+basal,distal response rises more slowly,0.99784,20.663
+basal,distal response rises more slowly,1.9957,25.345
+basal,distal response rises more slowly,2.9989,28.738
+basal,distal response rises more slowly,4.9946,35.415
+basal,distal response rises more slowly,7.4973,43.047
+basal,distal response rises more slowly,9.9946,47.756
+basal,distal response rises more slowly,14.995,54.439
+basal,distal response rises more slowly,19.995,60.043
+basal,distal response rises more slowly,29.995,70.334
+basal,distal response rises more slowly,39.995,78.689
+basal,distal response rises more slowly,49.995,84.935
+basal,"both, linear discriminant",0,3.2362
+basal,"both, linear discriminant",0.49622,17.006
+basal,"both, linear discriminant",0.99784,20.334
+basal,"both, linear discriminant",1.9957,25.302
+basal,"both, linear discriminant",2.9989,28.889
+basal,"both, linear discriminant",4.9946,35.475
+basal,"both, linear discriminant",7.4973,42.864
+basal,"both, linear discriminant",9.9946,47.783
+basal,"both, linear discriminant",14.995,54.471
+basal,"both, linear discriminant",19.995,60.038
+basal,"both, linear discriminant",29.995,70.108
+basal,"both, linear discriminant",39.995,78.684
+basal,"both, linear discriminant",49.995,84.849
+basal,"transform contrast, onsets within 2 ms",0,8.657
+basal,"transform contrast, onsets within 2 ms",0.49622,11.397
+basal,"transform contrast, onsets within 2 ms",0.99245,13.193
+basal,"transform contrast, onsets within 2 ms",1.9957,19.876
+basal,"transform contrast, onsets within 2 ms",2.9989,24.391
+basal,"transform contrast, onsets within 2 ms",4.9946,32.006
+basal,"transform contrast, onsets within 2 ms",7.4919,35.431
+basal,"transform contrast, onsets within 2 ms",9.9946,39.687
+basal,"transform contrast, onsets within 2 ms",14.995,49.622
+basal,"transform contrast, onsets within 2 ms",19.995,55.739
+basal,"transform contrast, onsets within 2 ms",29.995,64.18
+basal,"transform contrast, onsets within 2 ms",39.995,71.338
+basal,"transform contrast, onsets within 2 ms",42.406,73.695
+apical,distal response wider,0,3.0244
+apical,distal response wider,0.49864,3.935
+apical,distal response wider,0.99729,5.0623
+apical,distal response wider,1.9946,9.2846
+apical,distal response wider,2.9973,11.491
+apical,distal response wider,4.9973,14.661
+apical,distal response wider,7.4959,17.924
+apical,distal response wider,9.9946,20.52
+apical,distal response wider,14.997,27.902
+apical,distal response wider,19.995,35.36
+apical,distal response wider,29.995,47.577
+apical,distal response wider,39.995,57.149
+apical,distal response wider,49.995,69.805
+apical,distal response rises more slowly,0,10.797
+apical,distal response rises more slowly,0.49864,40.358
+apical,distal response rises more slowly,0.99729,46.715
+apical,distal response rises more slowly,1.9946,53.274
+apical,distal response rises more slowly,2.9973,58.179
+apical,distal response rises more slowly,4.9973,66.808
+apical,distal response rises more slowly,7.4959,74.266
+apical,distal response rises more slowly,9.9946,79.263
+apical,distal response rises more slowly,14.997,84.591
+apical,distal response rises more slowly,19.995,88.461
+apical,distal response rises more slowly,29.995,93.935
+apical,distal response rises more slowly,39.995,96.932
+apical,distal response rises more slowly,49.995,98.26
+apical,"both, linear discriminant",0,11.491
+apical,"both, linear discriminant",0.49864,43.566
+apical,"both, linear discriminant",0.99729,49.539
+apical,"both, linear discriminant",1.9946,55.566
+apical,"both, linear discriminant",2.9973,60.64
+apical,"both, linear discriminant",4.9973,69.122
+apical,"both, linear discriminant",7.4959,76.444
+apical,"both, linear discriminant",9.9946,80.9
+apical,"both, linear discriminant",14.997,86.125
+apical,"both, linear discriminant",19.995,89.561
+apical,"both, linear discriminant",29.995,94.52
+apical,"both, linear discriminant",39.995,97.019
+apical,"both, linear discriminant",49.995,98.244
+apical,"transform contrast, onsets within 2 ms",0,50.282
+apical,"transform contrast, onsets within 2 ms",0.49864,54.997
+apical,"transform contrast, onsets within 2 ms",0.99729,57.501
+apical,"transform contrast, onsets within 2 ms",1.9946,65.48
+apical,"transform contrast, onsets within 2 ms",2.9973,69.756
+apical,"transform contrast, onsets within 2 ms",4.9973,75.772
+apical,"transform contrast, onsets within 2 ms",7.4905,78
+apical,"transform contrast, onsets within 2 ms",9.9946,80.596
+apical,"transform contrast, onsets within 2 ms",14.997,86.054
+apical,"transform contrast, onsets within 2 ms",19.995,88.916
+apical,"transform contrast, onsets within 2 ms",29.995,92.19
+apical,"transform contrast, onsets within 2 ms",39.995,94.612
+apical,"transform contrast, onsets within 2 ms",42.715,95.339

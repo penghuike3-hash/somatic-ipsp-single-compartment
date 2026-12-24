@@ -1,0 +1,65 @@
+result,rates,path,cells,donors,mean,low95,high95
+"no noise, recorded kinetics, above recorded limit",slow,basal,206,156,33.54,31.56,35.8
+"no noise, same kinetics, above recorded limit",slow,basal,206,156,9.709,5.769,14.01
+"no noise, recorded kinetics, above mixture limit",slow,basal,206,156,6.704,5.419,8.265
+"no noise, same kinetics, above mixture limit",slow,basal,206,156,1.942,0,4.546
+"no noise, recorded kinetics, above recorded limit",slow,apical,205,155,76.75,73.64,79.78
+"no noise, same kinetics, above recorded limit",slow,apical,205,155,84.39,79.1,89.22
+"no noise, recorded kinetics, above mixture limit",slow,apical,205,155,46.85,42.97,50.68
+"no noise, same kinetics, above mixture limit",slow,apical,205,155,45.85,38.78,52.55
+"no noise, recorded kinetics, above recorded limit",fast,basal,206,156,48.16,45.26,51.26
+"no noise, same kinetics, above recorded limit",fast,basal,206,156,43.69,37.13,50.24
+"no noise, recorded kinetics, above mixture limit",fast,basal,206,156,3.83,1.998,6.122
+"no noise, same kinetics, above mixture limit",fast,basal,206,156,2.913,0.4999,5.83
+"no noise, recorded kinetics, above recorded limit",fast,apical,205,155,96.6,95.03,97.97
+"no noise, same kinetics, above recorded limit",fast,apical,205,155,98.54,96.6,100
+"no noise, recorded kinetics, above mixture limit",fast,apical,205,155,71.84,67.42,75.91
+"no noise, same kinetics, above mixture limit",fast,apical,205,155,80.49,74.63,85.98
+"bound-based test, tree, x1, 64 pairs",slow,basal,206,156,3.921,3.254,4.68
+"bound-based test, one compartment, x1, 64 pairs",slow,basal,206,156,0.3236,0.2292,0.425
+"bound-based test, tree, x1, 200 pairs",slow,basal,206,156,8.112,7.172,9.045
+"bound-based test, one compartment, x1, 200 pairs",slow,basal,206,156,0.8467,0.7031,1.001
+"bound-based test, tree, x1, 800 pairs",slow,basal,206,156,14.83,13.6,16.14
+"bound-based test, one compartment, x1, 800 pairs",slow,basal,206,156,1.979,1.788,2.168
+"bound-based test, tree, x1, 64 pairs",slow,apical,205,155,1.317,0.7877,1.932
+"bound-based test, one compartment, x1, 64 pairs",slow,apical,205,155,0.1463,0.08757,0.2119
+"bound-based test, tree, x1, 200 pairs",slow,apical,205,155,4.065,2.93,5.304
+"bound-based test, one compartment, x1, 200 pairs",slow,apical,205,155,0.3306,0.2369,0.4345
+"bound-based test, tree, x1, 800 pairs",slow,apical,205,155,12.25,9.945,14.67
+"bound-based test, one compartment, x1, 800 pairs",slow,apical,205,155,0.7587,0.5974,0.9315
+"bound-based test, tree, x1, 64 pairs",fast,basal,206,156,4.18,3.574,4.805
+"bound-based test, one compartment, x1, 64 pairs",fast,basal,206,156,0.5933,0.4591,0.7298
+"bound-based test, tree, x1, 200 pairs",fast,basal,206,156,9.094,8.136,10.09
+"bound-based test, one compartment, x1, 200 pairs",fast,basal,206,156,1.37,1.169,1.591
+"bound-based test, tree, x1, 800 pairs",fast,basal,206,156,18.01,16.59,19.47
+"bound-based test, one compartment, x1, 800 pairs",fast,basal,206,156,2.648,2.411,2.884
+"bound-based test, tree, x1, 64 pairs",fast,apical,205,155,0.9214,0.3489,1.653
+"bound-based test, one compartment, x1, 64 pairs",fast,apical,205,155,0.1409,0.08671,0.2051
+"bound-based test, tree, x1, 200 pairs",fast,apical,205,155,2.136,1.168,3.339
+"bound-based test, one compartment, x1, 200 pairs",fast,apical,205,155,0.4444,0.3328,0.5729
+"bound-based test, tree, x1, 800 pairs",fast,apical,205,155,5.772,3.998,7.864
+"bound-based test, one compartment, x1, 800 pairs",fast,apical,205,155,1.003,0.8075,1.215
+"bound-based test, tree, x4, 64 pairs",slow,basal,206,156,22.73,20.51,24.81
+"bound-based test, one compartment, x4, 64 pairs",slow,basal,206,156,1.062,0.9047,1.218
+"bound-based test, tree, x4, 200 pairs",slow,basal,206,156,32.84,30.64,35.16
+"bound-based test, one compartment, x4, 200 pairs",slow,basal,206,156,1.888,1.694,2.078
+"bound-based test, tree, x4, 800 pairs",slow,basal,206,156,42.35,40.18,44.51
+"bound-based test, one compartment, x4, 800 pairs",slow,basal,206,156,2.993,2.826,3.161
+"bound-based test, tree, x4, 64 pairs",slow,apical,205,155,9.116,6.928,11.35
+"bound-based test, one compartment, x4, 64 pairs",slow,apical,205,155,0.5907,0.4625,0.7296
+"bound-based test, tree, x4, 200 pairs",slow,apical,205,155,19.18,15.94,22.67
+"bound-based test, one compartment, x4, 200 pairs",slow,apical,205,155,1.019,0.8457,1.205
+"bound-based test, tree, x4, 800 pairs",slow,apical,205,155,33.05,28.72,37.49
+"bound-based test, one compartment, x4, 800 pairs",slow,apical,205,155,1.761,1.551,1.979
+"bound-based test, tree, x4, 64 pairs",fast,basal,206,156,16.48,14.76,18.13
+"bound-based test, one compartment, x4, 64 pairs",fast,basal,206,156,1.499,1.305,1.701
+"bound-based test, tree, x4, 200 pairs",fast,basal,206,156,26.3,24.31,28.32
+"bound-based test, one compartment, x4, 200 pairs",fast,basal,206,156,2.325,2.097,2.549
+"bound-based test, tree, x4, 800 pairs",fast,basal,206,156,37.13,34.96,39.28
+"bound-based test, one compartment, x4, 800 pairs",fast,basal,206,156,3.484,3.248,3.721
+"bound-based test, tree, x4, 64 pairs",fast,apical,205,155,4.114,2.662,5.894
+"bound-based test, one compartment, x4, 64 pairs",fast,apical,205,155,0.6449,0.4975,0.8095
+"bound-based test, tree, x4, 200 pairs",fast,apical,205,155,8.054,5.761,10.6
+"bound-based test, one compartment, x4, 200 pairs",fast,apical,205,155,1.187,1.001,1.39
+"bound-based test, tree, x4, 800 pairs",fast,apical,205,155,17.36,13.95,21.05
+"bound-based test, one compartment, x4, 800 pairs",fast,apical,205,155,2.027,1.776,2.302
