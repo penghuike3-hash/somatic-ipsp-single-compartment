@@ -1,0 +1,18 @@
+# Data of others that must not be uploaded, and files made from them
+inputs/*
+!inputs/cells.csv
+!inputs/cell_list.csv
+!inputs/current_steps.csv
+*.swc
+*.nwb
+*.sqlite
+# Compiled files, caches and new results
+*.so
+x86_64/
+arm64/
+__pycache__/
+.venv/
+cache/
+figures/
+tables_new*/
+.DS_Store

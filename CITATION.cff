@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or these tables, please cite this repository and the article."
+type: software
+title: "Code and results for: When can two somatic inhibitory potentials exclude a single compartment?"
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+authors:
+  - family-names: "Chen"
+    given-names: "Kairong"
+    affiliation: "The First Affiliated Hospital of Anhui Medical University, Department of Pain Management, Hefei, China"
+  - family-names: "Song"
+    given-names: "Yang"
+    affiliation: "The First Affiliated Hospital of Anhui Medical University, Department of Pain Management, Hefei, China"
+keywords:
+  - synaptic inhibition
+  - dendritic filtering
+  - cable theory
+  - Laplace transform
+  - model invalidation
+  - synaptic kinetics
+abstract: "Models of 206 reconstructed mouse cortical neurons, a contrast of Laplace transforms with bounds for a single passive compartment, a calibrated test for noisy recordings, and an analysis of averaged inhibitory potentials from the Allen Synaptic Physiology dataset."
