@@ -1,0 +1,40 @@
+measure,se_limit,analysis,post_class,difference,low95,high95,p,cells,experiments,positive
+slow,0.05,constant plus tail,all,0.01165,-0.03331,0.04621,0.6309,13,10,10
+slow,0.05,constant plus tail,ex,-0.0357,-0.08771,0.01581,0.5,3,3,1
+slow,0.05,constant plus tail,in,0.03429,-0.02849,0.06612,0.2812,9,6,8
+slow,0.1,constant plus tail,all,0.004111,-0.03668,0.04158,0.8478,20,15,11
+slow,0.1,constant plus tail,ex,-0.04159,-0.0968,-0.001327,0.1562,6,6,1
+slow,0.1,constant plus tail,in,0.03118,-0.02854,0.07008,0.3203,13,10,9
+slow,0.2,constant plus tail,all,-0.003134,-0.03589,0.03141,0.8643,27,20,13
+slow,0.2,constant plus tail,ex,-0.04349,-0.1023,-0.004568,0.125,8,8,1
+slow,0.2,constant plus tail,in,0.02151,-0.02794,0.0617,0.3564,17,13,10
+middle,0.05,constant plus tail,all,0.02258,-0.0102,0.05379,0.3594,11,9,8
+middle,0.05,constant plus tail,ex,0.001819,-0.03646,0.04431,1,3,3,2
+middle,0.05,constant plus tail,in,0.02769,-0.0158,0.06951,0.4375,7,5,5
+middle,0.1,constant plus tail,all,0.01632,-0.01587,0.06745,0.4385,15,11,11
+middle,0.1,constant plus tail,ex,-0.02857,-0.0617,0.01847,0.5,4,4,2
+middle,0.1,constant plus tail,in,0.03167,-0.01041,0.09923,0.2266,10,8,8
+middle,0.2,constant plus tail,all,0.008127,-0.02069,0.05555,0.6746,22,15,14
+middle,0.2,constant plus tail,ex,-0.03252,-0.0839,0.008486,0.25,5,5,2
+middle,0.2,constant plus tail,in,0.02257,-0.01547,0.08947,0.3057,16,12,11
+fast,0.05,constant plus tail,all,0.03977,0.01727,0.05905,0.003906,12,9,11
+fast,0.05,constant plus tail,ex,0.01507,0.0009964,0.03216,0.25,3,3,3
+fast,0.05,constant plus tail,in,0.04908,0.018,0.07267,0.0625,8,6,7
+fast,0.1,constant plus tail,all,0.03583,0.01444,0.06053,0.007324,16,12,14
+fast,0.1,constant plus tail,ex,0.005238,-0.01734,0.03539,0.625,4,4,3
+fast,0.1,constant plus tail,in,0.0475,0.0238,0.07956,0.007812,11,9,10
+fast,0.2,constant plus tail,all,0.03009,0.001547,0.0589,0.09839,22,15,14
+fast,0.2,constant plus tail,ex,-0.01555,-0.05132,0.02066,0.5,5,5,2
+fast,0.2,constant plus tail,in,0.04013,0.008446,0.07497,0.06738,16,12,11
+slow,0.1,flat baseline,all,0.004073,-0.1106,0.06696,0.9258,12,9,9
+slow,0.1,window to 12 ms,all,-0.002085,-0.03941,0.02623,0.9018,24,17,13
+slow,0.1,window to 15 ms,all,0.0005239,-0.03528,0.03235,0.9762,24,17,12
+slow,0.1,window from 0.5 ms,all,0.003408,-0.03257,0.03893,0.8559,22,17,13
+slow,0.1,only -55 mV,all,0.003976,-0.03752,0.04165,0.8533,20,15,11
+fast,0.1,flat baseline,all,-0.001486,-0.02468,0.05884,1,6,4,4
+fast,0.1,window to 12 ms,all,0.03228,0.01271,0.05459,0.008301,16,12,13
+fast,0.1,window to 15 ms,all,0.03619,0.01578,0.05977,0.005371,16,12,14
+fast,0.1,window from 0.5 ms,all,0.02601,0.005814,0.04537,0.03204,23,16,15
+fast,0.1,only -55 mV,all,0.03679,0.01628,0.06077,0.004395,16,12,14
+ln rise,0.1,unweighted,all,0.5281,0.2581,0.8209,0.003906,16,12,15
+ln width,0.1,unweighted,all,0.2019,-0.01194,0.3542,0.1875,7,6,6

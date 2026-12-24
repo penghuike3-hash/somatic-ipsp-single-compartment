@@ -1,0 +1,7 @@
+rates,pair,pairs,cells,sd_same_cell,error_sd,true_sd_same_cell,q90_same_cell,pairs_other_cell_same_slice,true_sd_other_cell_same_slice,true_sd_other_cells,p_same_cell_smaller
+slow,pvalb-pvalb,59,51,0.09531,0.09307,0.04043,0.1956,210,0.07977,0.1075,0.009248
+slow,sst-sst,43,33,0.09886,0.1108,0,0.159,101,0.06518,0.09851,0.007998
+middle,pvalb-pvalb,59,49,0.08542,0.1023,0,0.1472,205,0.04687,0.08738,0.002
+middle,sst-sst,31,25,0.08726,0.1071,0,0.1414,64,0,0.09431,0.04349
+fast,pvalb-pvalb,60,50,0.06229,0.06065,0.02275,0.09915,232,0.03044,0.04898,0.175
+fast,sst-sst,26,22,0.06531,0.06676,0,0.08602,62,0,0.06321,0.2044

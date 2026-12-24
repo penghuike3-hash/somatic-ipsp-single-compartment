@@ -1,0 +1,7 @@
+check,rates,synapses,median,robust_sd,median_se,robust_sd_of_z,correlation
+"same synapse, -55 minus -70 mV",slow,60,-0.01702,0.1171,0.07616,1.782,0.1557
+all pulses minus first pulses (sweeps shared),slow,640,-0.01513,0.0768,0.04565,,0.6263
+"same synapse, -55 minus -70 mV",middle,47,-0.02157,0.1107,0.07609,1.652,0.246
+all pulses minus first pulses (sweeps shared),middle,564,-0.01893,0.06296,0.05111,,0.6953
+"same synapse, -55 minus -70 mV",fast,56,-0.01238,0.0747,0.05486,1.351,0.2432
+all pulses minus first pulses (sweeps shared),fast,556,-0.01049,0.03745,0.03589,,0.5516

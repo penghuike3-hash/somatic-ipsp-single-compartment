@@ -1,0 +1,28 @@
+rates,pair,allowed,limit,pairs,cells,second_input_more_distal,first_input_more_distal
+slow,pvalb-pvalb,identical kinetics,0.019536,59,51,0,8
+slow,pvalb-pvalb,spread of ten published conductances,0.11002,59,51,0,6
+slow,pvalb-pvalb,any mixture of them,0.18947,59,51,0,1
+slow,pvalb-sst,identical kinetics,0.019536,45,20,0,3
+slow,pvalb-sst,spread of ten published conductances,0.11002,45,20,0,0
+slow,pvalb-sst,any mixture of them,0.18947,45,20,0,0
+slow,sst-sst,identical kinetics,0.019536,43,33,3,4
+slow,sst-sst,spread of ten published conductances,0.11002,43,33,2,1
+slow,sst-sst,any mixture of them,0.18947,43,33,0,0
+middle,pvalb-pvalb,identical kinetics,0.039736,59,49,0,4
+middle,pvalb-pvalb,spread of ten published conductances,0.10242,59,49,0,1
+middle,pvalb-pvalb,any mixture of them,0.18676,59,49,0,1
+middle,pvalb-sst,identical kinetics,0.039736,35,15,1,0
+middle,pvalb-sst,spread of ten published conductances,0.10242,35,15,0,0
+middle,pvalb-sst,any mixture of them,0.18676,35,15,0,0
+middle,sst-sst,identical kinetics,0.039736,31,25,0,0
+middle,sst-sst,spread of ten published conductances,0.10242,31,25,0,0
+middle,sst-sst,any mixture of them,0.18676,31,25,0,0
+fast,pvalb-pvalb,identical kinetics,0.039736,60,50,0,2
+fast,pvalb-pvalb,spread of ten published conductances,0.051531,60,50,0,2
+fast,pvalb-pvalb,any mixture of them,0.12073,60,50,0,1
+fast,pvalb-sst,identical kinetics,0.039736,32,16,4,0
+fast,pvalb-sst,spread of ten published conductances,0.051531,32,16,2,0
+fast,pvalb-sst,any mixture of them,0.12073,32,16,0,0
+fast,sst-sst,identical kinetics,0.039736,26,22,1,0
+fast,sst-sst,spread of ten published conductances,0.051531,26,22,1,0
+fast,sst-sst,any mixture of them,0.12073,26,22,0,0

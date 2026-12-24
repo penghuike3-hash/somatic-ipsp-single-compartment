@@ -1,0 +1,6 @@
+measure,sst_pv_pairs,same_class_pairs,median_sst_minus_pv,sd_same_class,auc,low95,high95,sst_pv_above_5pct_cutoff
+"contrast, 0.06 0.20 0.34 per ms",32,86,0.02517,0.09099,0.6319,0.4784,0.7535,9.375
+"contrast, 0.1 0.3 0.5 per ms",32,86,0.04791,0.08236,0.7271,0.5967,0.8349,18.75
+"contrast, 0.2 0.4 0.6 per ms",32,86,0.04872,0.06389,0.7444,0.6236,0.8497,21.88
+20-80 % rise time,32,86,0.4611,0.3651,0.8717,0.7696,0.9492,43.75
+half-width,12,23,0.2802,0.2487,0.7736,0.5746,0.9034,16.67
